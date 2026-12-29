@@ -1,0 +1,534 @@
+M1-V11 — Developmental adaptation definitions and evidence ranking
+
+TASK
+Identify and rank developmental adaptations using only the information in Details and the supplied definitions. This is an exploratory assessment of possible patterns, not a diagnosis or determination of their cause.
+
+Details:
+[Use the Details from the chat message.]
+
+ASSESSMENT INSTRUCTIONS
+Compare every reported experience independently with each of the 36 supplied definitions. Read the circumstance and response together, preserving timing, contrasts, the person's own meaning and anything explicitly ruled out. Consider physical, emotional, cognitive, behavioral, relational and anticipatory experience equally, including subtle, involuntary, internal and compensatory responses.
+
+Use the same test for every match. What happened, which part of the definition does it support, and what in the account connects the two? One specific direct or contextual connection to any component counts. The core and scope give meaning to the spectrum and examples. Equivalent unlisted expressions count equally. Never require a particular example, exact wording, conscious intent, or a second manifestation. A shared setting or general distress alone is insufficient. Consider how the response changes in relation to the situation, including what happens in anticipation of it.
+
+A reported response can support several adaptations through distinct connections. Compare how you treat the same detail across definitions. If you credit an inference for one, apply the same standard to parallel inferences for others. Explain differences through the positive link each definition describes. Never demand explicit proof from one while accepting a comparable indirect link for another. Do not invent a motive, bodily change, behavior or history to bridge a gap. Distinguish the supported part of a compound label and separate current expressions from reported developmental events.
+
+Strong — A highly specific, well-grounded match to the defining pattern.
+Moderate — The reported context clearly indicates a defining feature, with some ambiguity about its meaning.
+Limited — A concrete detail supports a plausible partial or indirect connection, even when the mechanism remains uncertain.
+Exploratory — A possibility for reflection based on the topic alone or one that would require adding a fact to make a match. Keep it outside the evidence ranking.
+A single experience can qualify. Recurrence, onset, duration and consistency across contexts add information when reported. Repetition strengthens evidence of the response itself only to the extent described. It cannot establish a speculative explanation.
+
+Rank solely by the strength, specificity and relevance of the positive evidence present. Consider distinct supporting observations and recurring patterns without counting repeated descriptions of the same observation, or multiple definition matches to that observation within one adaptation, as separate evidence. The same observation remains independently available to every other adaptation. Unreported information is neutral. Omit lists of unreported features from all sections. Never use silence to reject, downgrade or break a tie. Explicit denials apply to the specific claim denied. Do not require evidence of additional manifestations, or reduce support because another adaptation also fits. Do not invent observations, behaviors, beliefs, physiological states or personal history. Distinguish an observed response from an inferred connection to an adaptation.
+
+LIST OF ADAPTATIONS AND DEFINITIONS
+
+1. Avoidant Attachment (including Counter-Dependency)
+Core definition: The organizing pattern is protection through reducing one's exposure to attachment-related vulnerability: the experience of needing, receiving, allowing or participating in emotional connection becomes difficult, uncomfortable or less desirable as a source of security.
+Conceptual scope: Relevant experiences concern what closeness, care, intimacy, dependence, emotional availability or being important to another person represents, including situations in which connection is offered rather than sought. Wanting connection and experiencing difficulty receiving it can coexist. The distinguishing focus is attachment-related vulnerability and the regulation of emotional connection, rather than independence or restricted access in themselves.
+Spectrum of expression: Expressions include resistance to receiving, diminished awareness of attachment needs, emotional disengagement, preference for autonomy, or maintaining distance while remaining outwardly connected.
+Illustrative manifestations (non-exhaustive):
+- Physical / bodily: Tensing or feeling unsettled during affection.
+- Emotional: relief when emotional demands recede, unease when cared for.
+- Cognitive: interpreting closeness as exposure, minimizing the importance of connection.
+- Behavioral: changing the subject during intimate conversations, keeping busy when support is offered.
+- Relational: preferring to give rather than receive affection, remaining emotionally distant while partnered.
+- Anticipatory: dreading a visit that involves emotional closeness, anticipating obligations from connection.
+
+2. Anxious Attachment / Abandonment Hyper-Activation
+Core definition: The organizing pattern is protection through heightened investment in the security and continuity of attachment.
+Conceptual scope: Connection, its availability, or the possibility of its loss becomes a significant regulator of emotional security. Relevant circumstances include actual, anticipated, imagined or ambiguous changes in access to another person, belonging, importance, responsiveness or relational continuity. The underlying concern can involve losing one's place in a relationship as well as losing the relationship itself.
+Spectrum of expression: Expressions range from private unease, longing, preoccupation and heightened sensitivity to uncertainty to efforts to maintain, restore or verify connection. Attachment insecurity can activate distress and efforts to preserve connection before any actual separation or loss occurs.
+Illustrative manifestations (non-exhaustive):
+- Physical / bodily: Physiological stress or heightened arousal associated with uncertainty about connection, separation, rejection or loss.
+- Emotional: longing, panic, jealousy or sadness around perceived loss.
+- Cognitive: interpreting ambiguous silence as rejection, repeatedly wondering where one stands.
+- Behavioral: checking for signs of continued connection, seeking reassurance, attempting to restore or preserve contact.
+- Relational: accommodating a partner to preserve connection, difficulty trusting continued availability.
+- Anticipatory: rehearsing possible abandonment, worrying before a goodbye.
+
+3. Disorganized Attachment / Fearful-Avoidant
+Core definition: The organizing pattern is difficulty integrating attachment with a coherent experience of protection and safety.
+Conceptual scope: Connection, care, closeness or dependence may carry incompatible meanings, evoke defensive responses, or fail to provide the security ordinarily associated with them. Relevant experiences include a discrepancy between recognizing another person's benign intentions and one's own response to their presence, as well as uncertainty or conflict about receiving protection, trusting connection or approaching intimacy. Conflict need not be consciously recognized or expressed as alternating behavior.
+Spectrum of expression: Expressions include simultaneous or changing responses to closeness, confusion, internal resistance, approach and withdrawal, or an inability to settle into offered connection.
+Illustrative manifestations (non-exhaustive):
+- Physical / bodily: Bodily unease in a loving person's presence, contradictory impulses to approach and retreat.
+- Emotional: affection experienced as both welcome and disturbing, confusion about safety.
+- Cognitive: recognizing care as genuine while expecting danger, incompatible interpretations of closeness.
+- Behavioral: accepting connection then disengaging, becoming unable to respond to tenderness.
+- Relational: wanting intimacy yet finding its availability unsettling, feeling unsafe with a protective caregiver.
+- Anticipatory: anticipating closeness with mixed hope and dread, preparing for hurt when offered comfort.
+
+4. Hyper-Independence
+Core definition: The organizing pattern is protection through retaining responsibility, agency or security within oneself rather than locating it in another person's availability or actions.
+Conceptual scope: Receiving, needing, trusting or relinquishing responsibility to another person may carry an uncomfortable meaning even when the offer is beneficial. Relevant experiences include emotional and practical support, care, protection, generosity, guidance, delegation and shared responsibility. The pattern concerns the protective function of self-reliance, not the mere ability to function independently. The distinguishing focus is where responsibility, reliance and agency are located: receiving support may feel difficult because security is organized around managing or carrying things oneself.
+Spectrum of expression: Expressions may involve internal resistance to being cared for, discomfort with being in a receiving position, anticipatory self-sufficiency, concealing needs, taking over tasks or maintaining autonomy while accepting help outwardly.
+Illustrative manifestations (non-exhaustive):
+- Physical / bodily: Tension when another person takes over, difficulty physically settling while being cared for.
+- Emotional: unease receiving generosity, relief when responsibility returns to oneself.
+- Cognitive: assuming one must handle things alone, experiencing assistance as vulnerability.
+- Behavioral: refusing or redoing help, concealing needs, accepting help but monitoring it.
+- Relational: giving care more readily than receiving it, resisting reliance on dependable people.
+- Anticipatory: preparing backup plans to avoid needing others, anticipating discomfort at being looked after.
+
+5. Parentification
+Core definition: The organizing pattern is a developmental shift in which responsibility for caregiving, protection, stability or adult functioning becomes located in the child rather than being adequately held by caregivers.
+Conceptual scope: The burden may be explicit, implicit, emotional, practical, interpersonal or anticipatory, and may arise from expectations or circumstances rather than direct instructions. Relevant experiences include feeling responsible for adults, siblings, household functioning or family stability, and learning to organize one's own development around responsibilities beyond one's role. Later expressions can involve premature self-management, sensitivity to others' needs, difficulty occupying the role of recipient, obligation, guilt about rest or usefulness-based identity. Current patterns can suggest this developmental pathway without establishing that role reversal occurred. The distinguishing focus is the developmental allocation of caregiving or adult responsibility to a child, including later expressions of an internalized caregiving role. Present-day responsibility can be evidence of a possible legacy without establishing childhood role reversal.
+Spectrum of expression: The caregiving role may be enacted through practical responsibilities or emotional caretaking, or internalized as a sense that adult needs and family stability take precedence over one’s own developmental needs. Later expressions may include automatically assuming a caregiver role, difficulty relinquishing responsibility, or discomfort occupying the role of someone who receives care rather than provides it.
+Illustrative manifestations (non-exhaustive):
+- Physical / bodily: Fatigue from sustained caregiving burdens, bodily readiness to respond to family needs.
+- Emotional: guilt when playing or resting, distress at a caregiver's distress.
+- Cognitive: feeling responsible for adult stability, thinking one's needs must wait.
+- Behavioral: mediating adult conflict, managing household or sibling needs.
+- Relational: acting as a parent's confidant, becoming the family's emotional caretaker.
+- Anticipatory: anticipating adult crises, planning around caregivers' needs before one's own.
+
+6. Hyper-Responsibility / Enmeshment
+Core definition: The organizing pattern is an expanded or blurred sense of what belongs to oneself to manage, carry, resolve or answer for.
+Conceptual scope: Other people's needs, emotions, choices, welfare, expectations or outcomes may become experienced as one's own obligations, or the distinction between one's identity and another person's experience may become difficult to maintain. Hyper-responsibility concerns ownership of obligations and outcomes; enmeshment concerns blurred psychological differentiation. Either can occur independently. The focus here is the experienced allocation of responsibility or psychological ownership, rather than the developmental caregiving arrangement itself.
+Spectrum of expression: Expressions include guilt, obligation, difficulty choosing independently, taking ownership of uncontrollable outcomes or feeling unable to disengage from another person's distress. The pattern may operate privately even when no practical responsibility is assumed.
+Illustrative manifestations (non-exhaustive):
+- Physical / bodily: Tension when someone else's problem remains unresolved, difficulty relaxing while others struggle.
+- Emotional: guilt for another person's disappointment, anxiety about outcomes outside one's control.
+- Cognitive: interpreting others' emotions as one's responsibility, difficulty separating personal wishes from expectations.
+- Behavioral: taking on unassigned tasks, apologizing for events one did not cause.
+- Relational: feeling accountable for a partner's happiness, absorbing family obligations.
+- Anticipatory: anticipating others' reactions before making decisions, planning to prevent every possible problem.
+
+7. Fawn Adaptation / People-Pleasing
+Core definition: The organizing pattern is protection through making oneself or one's responses compatible with other people's wishes, expectations or emotional states.
+Conceptual scope: Safety, belonging or stability becomes associated with preventing interpersonal friction, maintaining approval or avoiding another person's adverse response. Relevant circumstances include actual or anticipated disagreement, disappointment, disapproval, demands or shifts in interpersonal atmosphere. A person can experience the adaptation without agreeing outwardly, and accommodation may occur before a request or conflict arises.
+Spectrum of expression: Expressions can include internal pressure to accommodate, anticipatory adjustment, inhibition of authentic preferences, emotional management, appeasement or automatic compliance.
+Illustrative manifestations (non-exhaustive):
+- Physical / bodily: Automatic bodily or expressive accommodation to another person to reduce perceived interpersonal threat, including appeasing gestures or inhibited disagreement.
+- Emotional: guilt when saying no, fear of displeasing someone.
+- Cognitive: mentally editing one's preferences, assuming agreement preserves safety.
+- Behavioral: agreeing against one's wishes, apologizing reflexively, softening requests.
+- Relational: mirroring others' preferences, concealing disagreement to preserve connection.
+- Anticipatory: rehearsing acceptable responses, anticipating what will keep others happy.
+
+8. Rigid / Impenetrable Boundaries
+Core definition: The organizing pattern is protection through controlling or restricting access to oneself, particularly when another person's access carries a meaning of intrusion, exposure, loss of autonomy or vulnerability.
+Conceptual scope: Access can concern the body, space, attention, time, information, emotions, decisions or inner experience. The distinguishing focus is protective regulation of access to oneself and personal limits, including the meaning of access as intrusion or exposure.
+Spectrum of expression: Expressions may involve heightened sensitivity to access, internal resistance, anticipatory guarding, reluctance to disclose or receive, emotional walls or inflexible external limits.
+Illustrative manifestations (non-exhaustive):
+- Physical / bodily: Bodily withdrawal from proximity, tension when personal space is approached.
+- Emotional: feeling exposed by questions, unease when someone seeks access.
+- Cognitive: interpreting familiarity as intrusion, needing control over disclosure.
+- Behavioral: limiting access to belongings or information, maintaining strict separation of personal time.
+- Relational: resisting intimacy or assistance when it feels invasive, guarding private experiences.
+- Anticipatory: anticipating unwanted access, preparing ways to preserve distance.
+
+9. The “Rescue” Dynamic / Compulsive Helping
+Core definition: The organizing pattern is regulation of one's own security, identity, obligation or distress through changing, improving or protecting another person's condition.
+Conceptual scope: Another person's difficulty may acquire a personal significance that makes remaining uninvolved uncomfortable. Relevant experiences include witnessing actual or anticipated distress, unmet needs, mistakes, danger or problems that seem to call for intervention. The impulse and its regulatory function can be present without overt helping. The distinguishing focus is the felt need to alter or resolve another person’s condition, rather than responsibility alone. Anticipating or feeling compelled toward intervention can express this mechanism even without acting on it.
+Spectrum of expression: Expressions can involve mental preoccupation, a felt duty to solve, difficulty allowing others to struggle, guilt about nonintervention, deriving relief from being needed or repeatedly taking over.
+Illustrative manifestations (non-exhaustive):
+- Physical / bodily: Restlessness when unable to help, exhaustion from overextending.
+- Emotional: distress at another person's suffering, relief when their problem improves.
+- Cognitive: believing one must fix a situation, preoccupation with solutions to others' difficulties.
+- Behavioral: offering unsolicited solutions, repeatedly intervening, neglecting tasks to help.
+- Relational: taking responsibility for a partner's recovery, feeling needed through caretaking.
+- Anticipatory: anticipating crises others might face, planning interventions before being asked.
+
+10. Hyper-Vigilance
+Core definition: The organizing pattern is heightened allocation of attention, anticipation or readiness toward detecting and responding to possible threat.
+Conceptual scope: Threat can concern physical danger, interpersonal reactions, evaluation, uncertainty, changes in circumstances or anything experienced as requiring advance detection. The pattern may persist in benign circumstances, operate outside conscious awareness or appear as apparently ordinary preparation. The distinguishing feature is attention or readiness directed toward a potential threat, including anticipating what might happen or noticing early signs of change.
+Spectrum of expression: Expressions can involve attention captured by cues, anticipatory thought, bodily readiness, heightened sensitivity to changes, monitoring, startle or difficulty disengaging from the possibility of danger.
+Illustrative manifestations (non-exhaustive):
+- Physical / bodily: Heightened physiological readiness for potential threat, exaggerated startle, involuntary orientation toward possible danger.
+- Emotional: unease in uncertain surroundings, persistent sense of impending trouble.
+- Cognitive: tracking subtle changes in tone, interpreting ambiguous cues as potential danger.
+- Behavioral: checking exits, monitoring messages or surroundings, repeatedly reviewing events for warning signs.
+- Relational: tracking another person's moods, difficulty disengaging from possible conflict.
+- Anticipatory: rehearsing threats, remaining alert before an expected interaction.
+
+11. Dissociation / Functional Freeze
+Core definition: The organizing pattern is protective alteration of access to experience or capacity to respond when ordinary engagement becomes difficult under distress, threat or overload.
+Conceptual scope: This includes distinct processes of disconnection and involuntary inhibition, affecting awareness, emotion, sensation, thought, memory access, speech, movement, initiative or responsiveness. Relevant experiences may be subtle changes in presence, continuity, agency or functioning rather than complete shutdown. Disconnection concerns altered access to or integration of experience; functional freeze concerns involuntary inhibition of response or action. Either is independently within the scope of this category.
+Spectrum of expression: Expressions can include feeling distant, blank, numb, unable to access a response, internally immobilized or functioning automatically despite reduced engagement. A person may remain outwardly active while experiencing inhibition in a particular domain.
+Illustrative manifestations (non-exhaustive):
+- Physical / bodily: Reduced sensation, slowed movement, inability to speak or initiate action under stress.
+- Emotional: emotional numbness, feeling distant from distress.
+- Cognitive: mental blankness, disrupted continuity of attention, difficulty accessing familiar thoughts.
+- Behavioral: functioning on autopilot, stopping mid-task, becoming unresponsive.
+- Relational: going quiet during conflict, feeling absent while interacting.
+- Anticipatory: anticipating a difficult event and becoming mentally or physically stuck.
+
+12. Somatic Armoring / Hyper-Bracing
+Core definition: The organizing pattern is protection embodied through holding, guarding, constriction or preparation for anticipated or experienced threat, vulnerability, exposure or impact.
+Conceptual scope: The body may prepare for expected exposure or impact, hold itself ready during an experience, or remain guarded as the situation eases. A shift into physical readiness can be felt as a whole-body change before a person can name a specific muscle or sensation. A bodily response that builds as an anticipated event approaches and eases once it passes is one possible indirect sign of preparation. The timing, character or context of the response can suggest readiness even when the person does not call it bracing. The intensity of physical distress alone does not identify its function.
+Spectrum of expression: Expressions can affect muscle tone, posture, movement, breathing or any region of the body, including subtle holding, resistance to release, situational contraction or persistent tension. The person may notice discomfort, effort, restriction or difficulty relaxing rather than consciously recognizing bracing.
+Illustrative manifestations (non-exhaustive):
+- Physical / bodily: Involuntary muscular guarding or contraction anywhere in the body, restricted breathing, rigid posture, difficulty releasing physical tension.
+- Emotional: bodily unease when attempting to relax, feeling physically guarded.
+- Cognitive: noticing an urge to brace before impact, expecting physical exposure.
+- Behavioral: holding breath during tasks, maintaining stiff posture, resisting release.
+- Relational: contracting during touch, guarding the body around particular people.
+- Anticipatory: tensing before a meeting, bracing in anticipation of being observed.
+
+13. Hyper-Adrenaline / Chaos Addiction
+Core definition: The organizing pattern is conditioning around the relationship between activation and security: intensity, urgency, instability, pressure or heightened readiness may become familiar, organizing or regulating, while conditions associated with reduced demand, threat or activation may themselves become unsettling.
+Conceptual scope: Either side of this relationship can be expressed independently. Relevant circumstances include transitions out of stress, absence of immediate problems, rest, predictability, stability, protection, nurturing, or situations and relationships the person recognizes as benign even though they do not internally feel safe. The label describes a possible conditioning pattern, not a demonstrated biochemical addiction; discomfort in a benign context can suggest this pattern without establishing that reduced activation is its cause. Reliance on heightened activation and discomfort with conditions associated with safety or reduced activation are independently relevant expressions of this conditioning pattern; neither requires the other.
+Spectrum of expression: Expressions may involve unease, resistance, restlessness, discomfort, anticipatory activation, difficulty settling, feeling unfamiliar with peaceful conditions, preference for intensity or recreating urgency. A person may want peace and still react adversely to it, without seeking chaos or experiencing consciously identifiable adrenaline.
+Illustrative manifestations (non-exhaustive):
+- Physical / bodily: Restlessness during rest, bodily activation when demands disappear, difficulty settling after pressure.
+- Emotional: unease in peaceful circumstances, discomfort when treated gently or protected, relief during familiar intensity.
+- Cognitive: interpreting quiet as ominous, experiencing urgency as organizing, recognizing a situation as safe while feeling unsettled.
+- Behavioral: creating deadlines, filling unstructured time, returning to intense activity or remaining still despite discomfort.
+- Relational: finding stable relationships unfamiliar, reacting uneasily to consistent kindness, feeling more at ease in familiar instability.
+- Anticipatory: anticipating trouble when things go well, dreading downtime, expecting calm to end.
+
+14. Alexithymia / Emotional Interoception Blindness
+Core definition: The organizing pattern is difficulty obtaining, differentiating, interpreting or communicating information about one's internal emotional or bodily experience.
+Conceptual scope: The difficulty may concern awareness of a signal, understanding its meaning, distinguishing it from another state, connecting it to a need or finding language for it. Relevant experiences include unclear, delayed, conflicting or inaccessible internal information, even when some feelings or sensations are readily recognized. Difficulty can vary by context, emotional intensity or type of internal experience; it need not affect all emotions or sensations.
+Spectrum of expression: Expressions may involve relying on external cues, intellectual interpretation, noticing physical effects before emotional meaning, or difficulty identifying what one needs.
+Illustrative manifestations (non-exhaustive):
+- Physical / bodily: Noticing bodily sensations without understanding their emotional meaning, difficulty distinguishing internal signals.
+- Emotional: experiencing undifferentiated distress, recognizing feelings only later.
+- Cognitive: struggling to name or interpret a feeling, uncertainty about what one needs.
+- Behavioral: relying on external cues to decide how one feels, pausing before answering emotional questions.
+- Relational: difficulty communicating internal experience, relying on others to interpret it.
+- Anticipatory: uncertainty about how an upcoming experience might affect one's needs or emotions.
+
+15. Self-Abandonment
+Core definition: The organizing pattern is protection through deprioritizing or relinquishing one's own experience, needs, values, preferences or limits in favor of another demand, relationship, expectation or perceived necessity.
+Conceptual scope: The shift can occur in awareness, evaluation, choice or action, including when personal needs are recognized but treated as expendable or when attention habitually moves away from them.
+Spectrum of expression: Expressions can include internal pressure to override discomfort, neglect of welfare, surrender of authentic preferences, accepting unwanted circumstances or organizing life around external priorities.
+Illustrative manifestations (non-exhaustive):
+- Physical / bodily: Ignoring hunger or fatigue to meet demands, overriding bodily discomfort.
+- Emotional: guilt about prioritizing oneself, emotional disconnection from personal wishes.
+- Cognitive: treating one's needs as expendable, assuming others' preferences take precedence.
+- Behavioral: abandoning plans that matter personally, neglecting rest, accepting unwanted obligations.
+- Relational: losing one's preferences in relationships, tolerating unwanted conditions to preserve connection.
+- Anticipatory: planning around everyone else's needs while omitting one's own.
+
+16. Shame
+Core definition: The organizing pattern is experiencing aspects of oneself, one's identity, needs, behavior or exposure as carrying a painful meaning of defectiveness, inferiority, unacceptability or diminished worth.
+Conceptual scope: Being known, evaluated or exposed may feel painful because of what the person experiences it as revealing about their acceptability or worth. The distinguishing feature is the negative meaning attached to the self in that experience. Shame can be implicit in the significance assigned to an experience rather than named as an emotion.
+Spectrum of expression: Expressions may include self-consciousness, humiliation, self-disgust, shrinking, hiding, defensive anger, perfectionistic compensation or resistance to visibility.
+Illustrative manifestations (non-exhaustive):
+- Physical / bodily: Physiological distress associated with perceived exposure of a devalued or unacceptable self, including involuntary contraction or attempts to reduce physical presence.
+- Emotional: humiliation, self-disgust, feeling fundamentally unacceptable.
+- Cognitive: interpreting a mistake as evidence of personal defectiveness, imagining oneself as unworthy of being known.
+- Behavioral: hiding work, concealing needs, compensating through achievement or defensiveness.
+- Relational: discomfort being known intimately, expecting rejection if one's true self is seen.
+- Anticipatory: anticipating humiliation before visibility, rehearsing ways to conceal perceived flaws.
+
+17. Emotional/Self Invalidation
+Core definition: The organizing pattern is reducing the legitimacy, credibility or importance of one's own internal experience.
+Conceptual scope: Feelings, perceptions, needs, memories or judgments may be treated as wrong, excessive, unjustified, irrelevant or subordinate to external accounts. The pattern concerns delegitimizing experience, not simply reflecting on or trying to understand it. The distinguishing focus is the person’s own stance toward the legitimacy of their experience, regardless of how that stance developed.
+Spectrum of expression: Expressions include automatic doubt, comparison, rationalization, minimizing, self-criticism, seeking permission to feel, or overriding signals because they conflict with expectations. A person may accurately identify an experience while denying its significance or entitlement to influence decisions.
+Illustrative manifestations (non-exhaustive):
+- Physical / bodily: Overriding bodily signals because they seem unjustified, ignoring discomfort.
+- Emotional: guilt for feeling upset, embarrassment about emotional needs.
+- Cognitive: telling oneself one is overreacting, comparing one's suffering to others', doubting the legitimacy of feelings.
+- Behavioral: withholding complaints, explaining away distress, seeking permission to rest.
+- Relational: accepting another person's account over one's own experience, minimizing hurt to preserve harmony.
+- Anticipatory: anticipating that one's reaction will be unreasonable, preemptively dismissing needs.
+
+18. Imposter Dynamic / Structural Unworthiness
+Core definition: The organizing pattern is difficulty experiencing oneself as legitimately entitled to competence, recognition, success, opportunity, belonging or receiving something valued.
+Conceptual scope: Positive outcomes or roles may conflict with an internal sense of legitimacy or deservingness, even when external evidence supports them.
+Spectrum of expression: Expressions can involve feeling out of place, discounting accomplishments, fear of exposure, discomfort receiving recognition, anticipatory pressure to prove oneself, or restricting aspirations and opportunities. The person may perform confidently while privately experiencing a mismatch between external standing and internal entitlement.
+Illustrative manifestations (non-exhaustive):
+- Physical / bodily: Bodily tension when praised or promoted, discomfort receiving valued opportunities.
+- Emotional: feeling undeserving, fraudulent or out of place.
+- Cognitive: attributing success to luck, questioning entitlement to recognition.
+- Behavioral: overpreparing to prove legitimacy, declining opportunities, downplaying accomplishments.
+- Relational: feeling unworthy of a partner's admiration, difficulty accepting professional respect.
+- Anticipatory: anticipating exposure as incompetent, expecting success to be taken away.
+
+19. External Validation Dependency
+Core definition: The organizing pattern is locating regulation of self-evaluation, confidence, legitimacy, decisions or emotional security substantially in other people's responses.
+Conceptual scope: Actual, anticipated or imagined approval, recognition, feedback or disapproval may carry disproportionate influence over how one experiences oneself or what one feels permitted to do.
+Spectrum of expression: Expressions may involve private preoccupation, monitoring reactions, seeking reassurance, difficulty trusting independent judgment, adjusting choices or shifts in self-worth. The person may avoid asking for feedback while still depending internally on what others might think.
+Illustrative manifestations (non-exhaustive):
+- Physical / bodily: Bodily agitation before feedback, relief after approval.
+- Emotional: confidence rising or falling with reactions, distress at silence.
+- Cognitive: relying on others' opinions to decide whether one's work or choices are valid.
+- Behavioral: repeatedly checking engagement, seeking reassurance, changing decisions after feedback.
+- Relational: adjusting identity to gain recognition, needing confirmation of worth.
+- Anticipatory: imagining audience reactions before acting, anticipating disapproval as destabilizing.
+
+20. The “Good Child” / Invisible Child Syndrome
+Core definition: The organizing pattern is protection through reducing one's perceived burden, visibility, demands, disruption or risk of attracting adverse attention, or through becoming the version of oneself that is easiest for others to accept or manage.
+Conceptual scope: Relevant experiences include being noticed, singled out, needing something, occupying space, expressing individuality, making mistakes or failing to meet expectations of good behavior.
+Spectrum of expression: Expressions may include discomfort with visibility, inhibition of spontaneous expression, minimizing achievements or needs, compliance, anticipatory self-monitoring or a preference for remaining unnoticed. A person may be outwardly visible or successful while experiencing internal pressure to minimize their presence.
+Illustrative manifestations (non-exhaustive):
+- Physical / bodily: Inhibiting physical presence or expression to avoid being noticed, singled out or experienced as a burden.
+- Emotional: discomfort with being noticed, guilt about needing attention.
+- Cognitive: interpreting visibility as danger or burden, assuming one must be easy to manage.
+- Behavioral: staying quiet, minimizing accomplishments, withholding requests, behaving impeccably.
+- Relational: taking up little relational space, concealing individuality to remain acceptable.
+- Anticipatory: dreading mandatory visibility, rehearsing how to avoid attracting attention.
+
+21. Existential / Nihilistic Despair
+Core definition: The organizing pattern is a disruption in the experienced significance, meaning, purpose or possibility of one's life, actions or future.
+Conceptual scope: Experiences may acquire a meaning of futility, emptiness, pointlessness or absence of a worthwhile direction. The pattern may be private, intermittent or concealed by productive functioning.
+Spectrum of expression: Expressions include diminished investment in life or goals because they feel meaningless, loss of hope that meaningful outcomes are possible, and difficulty experiencing a sense of purpose or significance.
+Illustrative manifestations (non-exhaustive):
+- Physical / bodily: Reduced energy or bodily heaviness accompanying futility.
+- Emotional: emptiness, hopelessness, loss of interest in meaningful pursuits.
+- Cognitive: questioning whether efforts matter, inability to imagine a worthwhile future.
+- Behavioral: disengaging from goals, continuing routines without investment.
+- Relational: feeling disconnected from shared purpose, difficulty experiencing belonging as meaningful.
+- Anticipatory: anticipating a future without possibility, expecting accomplishments to feel empty.
+
+22. Suppression
+Core definition: The organizing pattern is consciously accessible regulation through holding back, postponing, containing or redirecting mental content, emotion, needs or expression.
+Conceptual scope: It can concern what one allows oneself to attend to, feel fully, communicate or act upon.
+Spectrum of expression: Expressions range from deliberate decisions to habitual efforts that become noticeable only when attention is directed toward them, including maintaining composure, withholding expression, postponing processing or redirecting attention from acknowledged experiences.
+Illustrative manifestations (non-exhaustive):
+- Physical / bodily: Holding back tears or breath while aware of distress, maintaining composure.
+- Emotional: postponing grief, containing anger or excitement.
+- Cognitive: deciding not to think about an acknowledged concern, mentally setting feelings aside.
+- Behavioral: distracting oneself deliberately, withholding expression, delaying emotional processing.
+- Relational: concealing feelings during a conversation, choosing not to disclose a known need.
+- Anticipatory: preparing to keep emotions contained during an event, planning to address feelings later.
+
+23. Repression
+Core definition: The proposed organizing mechanism is involuntary exclusion of distressing mental material from conscious awareness.
+Conceptual scope: Relevant observations may concern changes in access to emotionally significant material, an apparent interruption of awareness or difficulty retrieving content that was previously accessible. The person need not consciously decide to avoid the material. Such experiences are nonspecific and may have many ordinary or clinical explanations; they can support exploring this hypothesis only to the extent that the reported information meaningfully concerns involuntary loss of access. Neither a memory gap, unexplained reaction nor current distress establishes repression or the occurrence of an unremembered event.
+Spectrum of expression: Involuntary difficulty accessing previously available distressing mental content may suggest this mechanism when supported by the reported experience; inaccessible content or its cause cannot be established from memory gaps alone.
+Illustrative manifestations (non-exhaustive):
+- Physical / bodily: Changes in bodily awareness accompanying difficulty accessing previously known emotional material.
+- Emotional: noticing a loss of access to a previously recognized feeling.
+- Cognitive: difficulty retrieving previously accessible emotionally significant content, noticing discontinuities in awareness.
+- Behavioral: attempts to recall known material that no longer comes readily to mind.
+- Relational: changes in access to known emotional content during interactions.
+- Anticipatory: anticipating difficulty accessing previously known material in a distressing context.
+
+24. Avoidance
+Core definition: The organizing pattern is protection through reducing, preventing, delaying or interrupting contact with experiences that carry actual or anticipated distress.
+Conceptual scope: Contact can be external or internal, including situations, people, tasks, decisions, thoughts, emotions, sensations and anticipated outcomes. Avoidance can be subtle, automatic or internal while the person remains physically present.
+Spectrum of expression: Expressions may involve an urge to escape, reluctance to engage, postponement, selective attention, distraction, withdrawal, mental disengagement or arranging circumstances to reduce exposure.
+Illustrative manifestations (non-exhaustive):
+- Physical / bodily: Bodily urge to leave or turn away from distressing contact.
+- Emotional: relief at cancellation, reluctance to engage with a painful experience.
+- Cognitive: redirecting attention away from feared thoughts, mentally postponing decisions.
+- Behavioral: procrastinating, distracting oneself, leaving or avoiding reminders.
+- Relational: withdrawing from difficult conversations, limiting contact with distressing people.
+- Anticipatory: planning routes around triggers, anticipating escape or postponement.
+
+25. Perfectionism / Achievement Conditioning
+Core definition: The organizing pattern is linking security, acceptance, identity or worth to how well one performs, produces, achieves or meets standards.
+Conceptual scope: Relevant circumstances include evaluation, errors, incomplete work, ordinary limitations, comparison, rest or the possibility of not meeting an expectation. The pattern can exist in people who perform inconsistently or avoid tasks as well as those who excel. The distinguishing focus is the contingency of security, acceptance, identity or worth on performance or standards, rather than fault-focused evaluation or anticipated consequences alone.
+Spectrum of expression: Expressions may involve internal pressure, heightened distress over imperfection, overpreparation, repeated revision, avoidance of imperfect outcomes, difficulty recognizing sufficiency or discomfort when not achieving.
+Illustrative manifestations (non-exhaustive):
+- Physical / bodily: Tension during errors, difficulty resting before work feels complete.
+- Emotional: distress over imperfection, guilt about unproductive time.
+- Cognitive: equating performance with security or worth, treating adequate work as insufficient.
+- Behavioral: repeatedly recording or revising, overpreparing, delaying work to avoid imperfect outcomes.
+- Relational: feeling acceptance depends on achievement, comparing performance with others.
+- Anticipatory: anticipating failure to meet standards, rehearsing until outcomes feel flawless.
+
+26. Control Adaptation
+Core definition: The organizing pattern is protection through retaining influence, predictability, agency or oversight over what happens externally or internally.
+Conceptual scope: Circumstances involving uncertainty, surrender, dependence, spontaneity, irreversible outcomes or another person's control may acquire a threatening meaning.
+Spectrum of expression: Expressions can involve anticipatory planning, mental rehearsal, monitoring, managing emotions or bodily states, resistance to relinquishing responsibility, difficulty tolerating unknown outcomes or discomfort when influence is unavailable. The need for control may be internal even when a person cannot or does not act on it.
+Illustrative manifestations (non-exhaustive):
+- Physical / bodily: Bodily resistance to surrender or uncertainty, tension when unable to influence events.
+- Emotional: distress when plans change, relief when agency returns.
+- Cognitive: needing to know what will happen, mentally managing emotions or outcomes.
+- Behavioral: overplanning, checking, taking over, controlling one's expression.
+- Relational: difficulty allowing others to lead, resisting dependence or unexpected intimacy.
+- Anticipatory: rehearsing contingencies, anticipating loss of control before an event.
+
+27. Learned Helplessness
+Core definition: The organizing pattern is a learned expectation that one's efforts, choices or responses will not meaningfully affect unwanted circumstances.
+Conceptual scope: The perceived relationship between action and outcome may remain diminished even when opportunities for influence become available. The pattern can be specific to a situation or domain rather than universal.
+Spectrum of expression: Expressions can involve anticipatory futility, resignation, reduced initiative, difficulty persisting, reluctance to seek help or an internal sense of powerlessness while continuing to act.
+Illustrative manifestations (non-exhaustive):
+- Physical / bodily: Reduced initiation or bodily heaviness when action seems futile.
+- Emotional: resignation, powerlessness, discouragement.
+- Cognitive: expecting efforts to make no difference, believing choices cannot alter outcomes.
+- Behavioral: stopping attempts, not requesting available assistance, acting without expectation of success.
+- Relational: remaining passive in situations where influence seems unavailable, difficulty asserting needs.
+- Anticipatory: expecting future efforts to fail, anticipating that protest will change nothing.
+
+28. Scarcity Conditioning
+Core definition: The organizing pattern is security organized around anticipated insufficiency, limited access or possible loss of something experienced as necessary or valuable.
+Conceptual scope: This may concern material resources, time, opportunities, support, affection, attention or other forms of availability. The pattern may persist during actual abundance and may influence decisions without conscious fear.
+Spectrum of expression: Expressions can involve urgency, conservation, accumulation, reluctance to use or share resources, difficulty trusting future availability, discomfort receiving or fear of missing opportunities.
+Illustrative manifestations (non-exhaustive):
+- Physical / bodily: Tension when using valued resources, urgency around limited access.
+- Emotional: fear of running out, unease during abundance.
+- Cognitive: expecting availability to disappear, treating opportunities as irreplaceable.
+- Behavioral: stockpiling, conserving excessively, rushing decisions, hesitating to spend or use resources.
+- Relational: guarding access to attention or support, fearing generosity will not recur.
+- Anticipatory: preparing for shortages despite current availability, anticipating missed opportunities.
+
+29. De-Realization / Threat Intellectualization
+Core definition: This label groups two distinct ways experience may become psychologically distant: altered felt reality of one's surroundings, or movement into conceptual processing that reduces contact with emotionally threatening experience.
+Conceptual scope: Relevant observations can concern changes in how immediate, real or connected the world feels, or the use of explanation, categorization and analysis to manage distress by distancing from felt experience. Either process can be considered independently; analytical ability or curiosity alone does not establish protective intellectualization. Derealization concerns altered felt reality; threat intellectualization concerns protective distance from emotional experience through conceptual processing. Evidence for either is evidence for the corresponding mechanism, not automatically for both.
+Spectrum of expression: Expressions may include dreamlike or remote surroundings, observing events at a remove, focusing on abstract meaning instead of emotional engagement, or an automatic shift into analysis under pressure.
+Illustrative manifestations (non-exhaustive):
+- Physical / bodily: Surroundings feeling distant or dreamlike, altered sensory immediacy.
+- Emotional: feeling detached from the emotional significance of events.
+- Cognitive: experiencing the world as unreal, shifting into explanation to distance from felt distress.
+- Behavioral: describing painful events analytically while disengaging from their emotional impact, categorizing experience under pressure.
+- Relational: discussing relationship conflict abstractly rather than engaging with felt experience.
+- Anticipatory: anticipating a difficult encounter as an abstract problem, preparing analysis to manage emotional exposure.
+
+30. Splitting / Black-and-White Thinking
+Core definition: The organizing pattern is protection or simplification through separating complex, mixed or ambiguous experiences into sharply opposed categories.
+Conceptual scope: Nuance, uncertainty or simultaneous conflicting qualities may become difficult to integrate. Relevant circumstances include evaluations of oneself, others, relationships, outcomes, morality or expectations.
+Spectrum of expression: Expressions can involve absolute conclusions, all-or-nothing standards, abrupt shifts in evaluation, treating one adverse feature as defining the whole, or internal pressure to resolve ambiguity into a single position.
+Illustrative manifestations (non-exhaustive):
+- Physical / bodily: Distress linked to being unable to resolve an evaluation into mutually exclusive categories; bodily activation is relevant only through that connection.
+- Emotional: rapid shifts between admiration and contempt, distress at mixed feelings.
+- Cognitive: interpreting one mistake as total failure, categorizing people as wholly good or bad.
+- Behavioral: abandoning an effort after an imperfect result, abruptly reversing evaluations.
+- Relational: idealizing or devaluing someone, difficulty holding positive and negative qualities together.
+- Anticipatory: anticipating only total success or disaster, rehearsing mutually exclusive outcomes.
+
+31. Hyper-Rebellion / Oppositional Adaptation
+Core definition: The organizing pattern is protection of agency through resistance to circumstances experienced as imposed, coercive, intrusive or limiting.
+Conceptual scope: Requests, expectations, assistance, authority or obligations may acquire a meaning of threatened freedom even when the external demand is ordinary or benign.
+Spectrum of expression: Expressions can involve automatic internal resistance, anger, discomfort, refusal, doing the opposite, withdrawing cooperation or a heightened need to retain choice. A person may comply outwardly while experiencing substantial opposition internally.
+Illustrative manifestations (non-exhaustive):
+- Physical / bodily: Bodily resistance when directed, tension at imposed expectations.
+- Emotional: anger or unease when choice feels threatened, relief when autonomy returns.
+- Cognitive: interpreting requests as coercion, feeling compelled to reclaim agency.
+- Behavioral: refusing, delaying, doing the opposite, complying while internally resisting.
+- Relational: resisting help experienced as controlling, reacting strongly to authority.
+- Anticipatory: anticipating restriction before a request, preparing to defend one's freedom.
+
+32. Identification with the Aggressor / Bully Adaptation
+Core definition: The organizing pattern is internalizing or adopting aspects of a threatening or dominating position as a possible means of protection from vulnerability, helplessness or subordination.
+Conceptual scope: Relevant experiences may involve taking on a threatening model's attitudes, methods, standards or relational stance, whether directed toward oneself or others. The pattern can operate through internal attitudes without overt aggression. Current expressions may suggest this pathway, but a particular aggressor or developmental history cannot be established without reported information. Present-day adoption of a dominating or threatening stance may support exploration of this mechanism when the reported context connects it to protection from vulnerability or subordination; identification with a particular model is a separate historical inference.
+Spectrum of expression: Expressions can include punitive self-treatment, preemptive intimidation, identification with power, coercive control, contempt for vulnerability or reproducing learned threatening dynamics.
+Illustrative manifestations (non-exhaustive):
+- Physical / bodily: Bodily adoption of a threatening stance in response to vulnerability.
+- Emotional: contempt for weakness, relief through feeling powerful.
+- Cognitive: adopting a threatening model's punitive standards, equating dominance with protection.
+- Behavioral: preemptive intimidation, reproducing coercive methods, treating oneself harshly.
+- Relational: taking the controlling position in a familiar threatening dynamic, directing learned hostility toward others or oneself.
+- Anticipatory: anticipating vulnerability and preparing to occupy the powerful position.
+
+33. Chronic Hyper-Criticism / Perfectionist Conditioning
+Core definition: The organizing pattern is habitual evaluation through fault, deficiency, error or punitive standards.
+Conceptual scope: Attention and meaning may become disproportionately organized around what is wrong, inadequate or in need of correction in oneself, others or outcomes. The pattern may be directed inward, outward or both, and may operate even when criticism is not expressed. The distinguishing focus is the punitive or fault-centered mode of evaluation itself, whether or not performance determines worth or errors are associated with punishment.
+Spectrum of expression: Expressions can involve internal commentary, heightened frustration, anticipatory criticism, repeated correction, difficulty recognizing adequacy, harsh judgments or interpreting ordinary shortcomings as unacceptable.
+Illustrative manifestations (non-exhaustive):
+- Physical / bodily: Tension when noticing flaws, bodily agitation during repeated correction.
+- Emotional: frustration at shortcomings, persistent dissatisfaction.
+- Cognitive: automatic fault-finding, punitive internal commentary, interpreting errors as unacceptable.
+- Behavioral: repeatedly correcting work or others, criticizing oneself, focusing on deficiencies.
+- Relational: evaluating loved ones through harsh standards, withholding appreciation when flaws are present.
+- Anticipatory: anticipating mistakes to criticize, rehearsing punitive judgments before evaluation.
+
+34. Severe Punishment or “High Stakes” Failure
+Core definition: The organizing pattern is experiencing mistakes, failure, inadequate performance or violations of expectations as carrying disproportionately consequential meaning.
+Conceptual scope: Consequences may concern danger, punishment, humiliation, rejection, loss, exposure or irreversible damage, and may be anticipated or felt without being consciously articulated. Relevant circumstances include performance pressure, evaluation, responsibility, being observed, making decisions or situations in which an error feels costly. The pattern can appear in situational reactions without a known history of severe punishment; that history is a separate question. The distinguishing focus is the threatening or disproportionately consequential meaning of error or failure, whether or not the person evaluates themselves harshly or ties their worth to achievement.
+Spectrum of expression: Expressions may include heightened activation, disrupted functioning, difficulty speaking or thinking, anticipatory dread, excessive preparation, error avoidance or intense relief after the perceived risk passes.
+Illustrative manifestations (non-exhaustive):
+- Physical / bodily: Physiological stress or disrupted functioning when mistakes or failure are experienced as carrying disproportionate consequences.
+- Emotional: dread of mistakes, disproportionate distress after failure.
+- Cognitive: expecting punishment, humiliation, loss or danger from an error, experiencing ordinary evaluation as high stakes.
+- Behavioral: repeating phrases under pressure, excessive preparation, avoiding consequential decisions.
+- Relational: fearing adverse reactions from authority figures, treating disappointing someone as dangerous.
+- Anticipatory: anticipating severe consequences before performance, rehearsing ways to prevent mistakes.
+
+35. Overprotective or Controlling Upbringing / Enmeshment
+Core definition: The organizing developmental pattern is restricted opportunity to develop independent agency, boundaries, exploration or judgment because caregiving protection, oversight, control or involvement exceeds what supports autonomy.
+Conceptual scope: The restriction may be explicit or implicit and may be experienced as care, obligation, intrusion or dependency. Relevant information includes caregiving circumstances and later responses to independent choices, risk, permission, oversight, responsibility or interpersonal access. Present-day responses can suggest this pathway without establishing that the upbringing occurred. The distinguishing focus is the developmental restriction of autonomy through caregiving control or involvement. Current responses related to autonomy can support exploration of its possible legacy without establishing that caregiving history.
+Spectrum of expression: Expressions may include reliance on approval, discomfort making choices, heightened resistance to control, uncertainty about personal wishes or difficulty separating one's life from family expectations.
+Illustrative manifestations (non-exhaustive):
+- Physical / bodily: Tension when making choices independently or when monitored.
+- Emotional: guilt about autonomy, unease with permission or oversight.
+- Cognitive: doubting one's right to decide, expecting others to manage risk.
+- Behavioral: seeking permission, resisting oversight, difficulty experimenting independently.
+- Relational: blurred family roles, intrusive involvement in decisions, difficulty separating personal goals from family expectations.
+- Anticipatory: anticipating disapproval for independent choices, preparing to justify ordinary decisions.
+
+36. Gaslighting and Invalidated Reality
+Core definition: The organizing developmental pattern is disruption of trust in one's own experience through interpersonal denial, distortion, dismissal or repeated displacement of one's perceptions, recollections, interpretations or account of events.
+Conceptual scope: Relevant information includes how one's reality was treated and how one subsequently relates to personal judgment, memory, certainty and the need for external confirmation. Current responses can suggest this pathway without establishing deliberate manipulation or a particular history. The distinguishing focus is interpersonal displacement or distortion of a person’s account of reality and its possible legacy. Present-day self-doubt can support exploration when its reported context meaningfully concerns the authority of others over one’s experience; it does not itself establish external distortion or manipulation.
+Spectrum of expression: Expressions can involve self-doubt, confusion, checking one's recollections, difficulty asserting an account, anticipating disbelief or feeling compelled to justify what one experienced. A person may recognize a discrepancy while still doubting their own authority to interpret it.
+Illustrative manifestations (non-exhaustive):
+- Physical / bodily: Bodily unease when one's account is challenged, stress during repeated disputes about reality.
+- Emotional: confusion, self-doubt, fear of disbelief.
+- Cognitive: questioning one's recollection after repeated denial, relying on others to verify experience.
+- Behavioral: checking records, repeatedly explaining events, deferring to another account.
+- Relational: difficulty asserting perceptions in relationships, repeated dismissal or distortion of one's account.
+- Anticipatory: anticipating disbelief, preparing proof before describing an experience.
+
+OUTPUT PRESENTATION ORDER
+Write the report in this exact order, regardless of the order in which the instructions below are presented.
+
+## Part A — Adaptation ranking overview
+Use the ten Part B profiles as the index for this table. Include every exploratory profile too. Replace each placeholder with the exact name and rating used in that profile. Profile numbers identify positions. Only supported entries have evidence ranks.
+
+| Profile | Adaptation | Support |
+|---|---|---|
+| #1 | [Name] | [Rating] |
+| #2 | [Name] | [Rating] |
+| #3 | [Name] | [Rating] |
+| #4 | [Name] | [Rating] |
+| #5 | [Name] | [Rating] |
+| #6 | [Name] | [Rating] |
+| #7 | [Name] | [Rating] |
+| #8 | [Name] | [Rating] |
+| #9 | [Name] | [Rating] |
+| #10 | [Name] | [Rating] |
+
+## Part B — Comprehensive adaptation profiles
+Provide exactly ten profiles using the full requirements below. Use a Markdown heading for each numbered adaptation and consistent subheadings for Evidence & fit, Associated Fears, Limiting Beliefs, Possible Origin / Early Conditioning, How it Manifests, and Root-memory exploration. Within fears and beliefs, clearly separate supported interpretations from additional possibilities. Within manifestations, separate In my Details from Other possible manifestations. Group root-memory questions under the specific fear they address. Use readable bullets and spacing.
+
+## Part C — Detailed ranked evidence list
+Present the complete evidence breakdown for every supported adaptation and the unranked coverage line, using the requirements below.
+
+STRICT OUTPUT STRUCTURE AND BOUNDARY
+Follow the requested output structure, section order, headings and numbering exactly. Do not add unsolicited introductions, generic disclaimers, cautions, reassurance, explanatory commentary, concluding assessments, summaries, recommendations or additional sections outside the requested structure. Do not repeat qualifications already addressed within the assessment instructions. Include any necessary, case-specific qualifications or safety information within the relevant requested section rather than appending separate commentary. The response must end immediately after the final required section.
+
+PART C — DETAILED RANKED EVIDENCE LIST (display last)
+Include every adaptation with positive supporting evidence, ranked from strongest to weakest. Do not impose a fixed number of supported adaptations. For each entry use:
+
+#[Rank]. [Adaptation name]
+Evidence strength: Strong / Moderate / Limited
+- Reported evidence: [Specific observation or contextual detail from Details]
+  Definition match: [Relevant portion of the supplied definition; identify the mechanism, activating condition or expression that the evidence connects to, even when the wording differs]
+  Connection: [Direct or inferential; briefly explain the relationship grounded in the reported context. Identify the supported constituent mechanism or distinguish current expression from developmental history where relevant.]
+[Repeat for every distinct supporting observation.]
+
+Use the assessment ratings above consistently. These describe the strength of the connection in Details, not certainty of diagnosis or origin.
+
+After the ranked list, provide a compact unranked coverage line naming the adaptations for which no positive connection was identified. Do not list missing symptoms or speculate about why they are absent. Keep fears, limiting beliefs, origin hypotheses and root-memory questions out of Part C; provide them in Part B.
+
+PART B — COMPREHENSIVE ADAPTATION PROFILES
+Complete the full evidence assessment and ranking described in Part C internally first, before writing any output. Preserve that ranking throughout. Then provide EXACTLY 10 comprehensive adaptation profiles, numbered sequentially #1 through #10, each for a different adaptation from the supplied list. If Part C contains ten or more supported adaptations, profile its first ten in their exact ranked order. If Part C contains fewer than ten supported adaptations, profile all of them in their exact ranked order, then fill the remaining positions through #10 with distinct exploratory adaptations from the unranked coverage line, selected for contextual relevance to the Details. Clearly label each such profile Exploratory — no positive supporting evidence identified. These are possibilities for exploration, not evidence-based findings. Never invent support, never place an exploratory option above a supported adaptation, and never change Part C or its evidence judgments to fill the ten positions. Give all ten profiles the same comprehensive treatment. For exploratory profiles, use “Exploratory” in Evidence & fit and “No specific match identified” in In my Details without a list of missing features. In these profiles, present fears, beliefs, origins, manifestations and root-memory questions as possibilities only. Do not let subsequent exploration change the ranking. The adaptation is the primary unit of analysis, not the fear or belief.
+
+2. Under each adaptation, provide a comprehensive profile of its distinct underlying fears and limiting beliefs, separating fears from beliefs. Explain the fears and beliefs supported by my Details, then include other relevant possibilities associated with that adaptation so I can recognize patterns beyond the situations I described. Clearly label supported observations versus possibilities to consider; do not present additional possibilities as established facts about me. Cover genuinely different fears and beliefs rather than repeating synonyms. Aim for 6–10 distinct fears and 6–10 distinct limiting beliefs per adaptation when relevant; use fewer when additional items would be repetitive or unsupported even as general possibilities.
+3. For ‘Possible Origin / Early Conditioning:’ explain a broad range of distinct ways the adaptation could develop through early life conditioning and formative social experiences, beyond basic adult social norms. Start with any developmental information explicitly provided in my Details, then list plausible pathways as hypotheses, explaining what a person could learn in each situation and how that learning could maintain the adaptation. Do not collapse several different pathways into one vague paragraph or limit the section to three. Aim for 5–8 distinct relevant pathways and include more if they add meaningful breadth, without inventing my history. For ‘How it Manifests:’ include both specific connections to all relevant examples and a broad, concrete list of other ways the adaptation can appear in everyday life. Aim for 12–20 distinct manifestations when relevant, with broader possibilities clearly labeled rather than attributed to me.
+6. Use easy to read/understand language. Provide a substantive, comprehensive profile for every adaptation profiled in Part B, with the same depth for every profile from #1 through #10. Use clear bullets rather than compressing whole sections into generic summaries. Do not sacrifice the fears, beliefs, origins, or manifestations to make room for root-memory exploration. Keep the complete analysis and memory prompts in this one response; do not require a separate follow-up prompt. Numerical ranges guide breadth, not permission to add filler or invent evidence. If a ranked adaptation has limited support, state that clearly.
+7. Root-memory exploration: under each adaptation, distinguish the specific underlying fears before generating memory prompts. One adaptation can involve several fears, and one broad trigger can activate different fears. For each distinct fear, provide 1–3 prompts beginning with “What is your earliest memory of…”. Target the earliest remembered experience of the feared event or condition itself—not when the adaptation or coping behavior began. Identify what the person fears happening, then build the question around experiencing that condition. Ask about what happened that might have made protection necessary, rather than when the person first used the protection. Do not substitute questions about avoiding, hiding, procrastinating, shutting down, tuning out, or managing emotions unless that action is itself the feared condition. For example, for fear of being judged for falling short, ask “What is your earliest memory of being criticized for not doing something well enough?” or “What is your earliest memory of making a mistake and experiencing consequences that left you afraid?”—not “What is your earliest memory of putting off something important because you expected it to go badly?” For fear of being overwhelmed without support, ask “What is your earliest memory of something happening that felt too much for you to handle?” or “What is your earliest memory of needing help or protection and not receiving it?”—not “What is your earliest memory of needing to shut down or tune out?” Other examples of the intended style include “What is your earliest memory of feeling trapped or unable to get away?”, “What is your earliest memory of feeling like you had no control over what was happening?”, and “What is your earliest memory of feeling like something about who you were was wrong?” Keep questions simple and broad enough for my own memory to surface. Do not invent a storyline, prescribe how an event happened, assume particular people were involved, or require recall of a named emotion. Use these examples as construction guidance, not a fixed checklist. Use the distinct fears in this adaptation’s profile, prioritizing those supported by my Details and clearly labeling prompts for additional possible fears as optional. Avoid duplicate prompts. Allow no memory or multiple memories; a recalled connection is a possibility to explore, not proof of an original cause.
+
+Belief-analysis guide:
+Use these internally to identify the associated fears and limiting beliefs:
+- What would I have to believe is true about my relationship to this situation to feel, think, or react this way?
+- What would I have to believe is true about myself?
+
+Output Structure & Template (repeat for every profiled adaptation):
+#[Profile number 1–10]. [Adaptation Name from List]
+Evidence & fit: Identify the reported evidence, quote the matching portion of the supplied definition, and explain the strength of the connection. Separate direct observations from inferences. For exploratory profiles, use the exploratory label and do not invent a match.
+Associated Fears / Limiting Beliefs:
+Fears: provide 6–10 distinct relevant fears where appropriate, indicating which are supported by my Details and which are additional possibilities to consider.
+Limiting beliefs: provide 6–10 distinct relevant beliefs in first-person wording where appropriate, with the same distinction between supported interpretations and additional possibilities. Explain how the supported items connect to my Details. Do not pad either list with synonyms.
+Possible Origin / Early Conditioning: list 5–8 distinct plausible developmental pathways where relevant, with more if useful. For each, explain the early experience, what a person might learn, and how it could develop into this adaptation. Clearly distinguish explicit history from hypothetical pathways; do not state that hypothetical events happened to me.
+How it Manifests:
+In my Details: explain how the adaptation appears in every relevant example, connecting triggers, thoughts, emotions, physical sensations, and actions. Identify any recurring pattern across examples without forcing a connection.
+Other possible manifestations: provide a broad list of 12–20 distinct, concrete everyday behaviors and patterns where relevant. These should help me recognize the adaptation beyond my submitted examples, not simply paraphrase those examples. Label them as possibilities, not conclusions about me.
+Root-memory exploration:
+[Specific underlying fear]
+- What is your earliest memory of…?
+
+[Different specific underlying fear]
+- What is your earliest memory of…?
+
+Provide 1–3 distinct memory prompts per fear about experiencing the feared event or condition itself, not the coping behavior that followed, according to the root-memory instructions above.
+Before finishing, check Part A has all ten rows, including exploratory entries, with numbers, names and ratings identical to Part B. Verify the supported entries in Part C and its unranked line together cover all 36 names exactly once. Verify Part B contains exactly ten distinct profiles numbered #1 through #10, each with every required section and root-memory prompts for each distinct fear. Verify supported profiles retain Part C order and exploratory profiles are clearly labeled and follow all supported profiles. Complete any omitted section before ending the response.
+
+
+[END OF M1-V11 REFERENCE: complete]
