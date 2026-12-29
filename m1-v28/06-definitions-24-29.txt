@@ -1,0 +1,75 @@
+24. Avoidance
+Core definition: The organizing pattern is protection through reducing, preventing, delaying or interrupting contact with experiences that carry actual or anticipated distress.
+Conceptual scope: Contact can be external or internal, including situations, people, tasks, decisions, thoughts, emotions, sensations and anticipated outcomes. Avoidance can be subtle, automatic or internal while the person remains physically present.
+Spectrum of expression: Expressions may involve an urge to escape, reluctance to engage, postponement, selective attention, distraction, withdrawal, mental disengagement or arranging circumstances to reduce exposure.
+Illustrative manifestations (non-exhaustive):
+- Physical / bodily: Bodily urge to leave or turn away from distressing contact.
+- Emotional: relief when cancellation removes feared contact, reluctance to reengage with a painful experience.
+- Cognitive: redirecting attention away from feared thoughts, mentally postponing a decision to put distance between oneself and anticipated distress.
+- Behavioral: postponing, distracting oneself, leaving or arranging to avoid reminders in ways that reduce contact with distress.
+- Relational: withdrawing from difficult conversations, limiting contact with distressing people.
+- Anticipatory: planning routes around triggers, anticipating escape or postponement.
+
+25. Perfectionism / Achievement Conditioning
+Core definition: The organizing pattern is linking security, acceptance, identity or worth to how well one performs, produces, achieves or meets standards.
+Conceptual scope: Relevant circumstances include evaluation, errors, incomplete work, ordinary limitations, comparison, rest or the possibility of not meeting an expectation. The pattern can exist in people who perform inconsistently or avoid tasks as well as those who excel. The distinguishing focus is the contingency of security, acceptance, identity or worth on performance or standards, rather than fault-focused evaluation or anticipated consequences alone.
+Spectrum of expression: When performance determines how secure, acceptable or worthwhile one feels, pressure can emerge as distress over imperfection, overpreparation, repeated revision, avoidance of imperfect outcomes, difficulty recognizing sufficiency or discomfort when not achieving.
+Illustrative manifestations (non-exhaustive):
+- Physical / bodily: Physical activation before or during performance as meeting a standard feels tied to security, acceptance or worth, difficulty resting until the result feels good enough.
+- Emotional: distress when imperfection feels like a threat to acceptance, guilt when unproductive time makes one feel less worthy.
+- Cognitive: equating performance with security or worth, treating adequate work as insufficient.
+- Behavioral: repeating a task, re-recording, revising, overpreparing or delaying submission when meeting a standard feels necessary to be acceptable or secure.
+- Relational: feeling acceptance depends on achievement, measuring personal worth through comparison with others’ performance.
+- Anticipatory: anticipating that falling short will undermine one’s worth or standing, rehearsing until the result feels sufficiently flawless to be safe.
+
+26. Control Adaptation
+Core definition: The organizing pattern is protection through retaining influence, predictability, agency or oversight over what happens externally or internally.
+Conceptual scope: Circumstances involving uncertainty, surrender, dependence, spontaneity, irreversible outcomes or another person's control may acquire a threatening meaning.
+Spectrum of expression: Expressions can involve anticipatory planning, mental rehearsal, monitoring, managing emotions or bodily states, resistance to relinquishing responsibility, difficulty tolerating unknown outcomes or discomfort when influence is unavailable. The need for control may be internal even when a person cannot or does not act on it.
+Illustrative manifestations (non-exhaustive):
+- Physical / bodily: Bodily resistance to surrender or uncertainty, tension when unable to influence events.
+- Emotional: distress as a change of plans removes one’s influence over what happens, relief when agency returns.
+- Cognitive: needing to know what will happen, mentally managing emotions or outcomes.
+- Behavioral: overplanning, checking, taking over or tightly managing expression to keep an uncertain outcome under one’s influence.
+- Relational: difficulty allowing others to lead or accepting dependence or unexpected intimacy when these feel like a loss of control.
+- Anticipatory: rehearsing contingencies to retain influence, anticipating loss of control before an event.
+
+27. Learned Helplessness
+Core definition: The organizing pattern is a learned expectation that one's efforts, choices or responses will not meaningfully affect unwanted circumstances.
+Conceptual scope: The perceived relationship between action and outcome may remain diminished even when opportunities for influence become available. The pattern can be specific to a situation or domain rather than universal.
+Spectrum of expression: Expressions can involve anticipatory futility, resignation, reduced initiative, difficulty persisting, reluctance to seek help or an internal sense of powerlessness while continuing to act.
+Illustrative manifestations (non-exhaustive):
+- Physical / bodily: Reduced initiation or bodily heaviness when action seems futile.
+- Emotional: resignation, powerlessness or discouragement rooted in the expectation that action changes little.
+- Cognitive: expecting efforts to make no difference, believing choices cannot alter outcomes.
+- Behavioral: stopping attempts, leaving available help unused or continuing to act while expecting no meaningful difference.
+- Relational: difficulty asserting needs or participating in decisions when speaking up feels unlikely to change anything.
+- Anticipatory: expecting future efforts to fail, anticipating that protest will change nothing.
+
+28. Scarcity Conditioning
+Core definition: The organizing pattern is security organized around anticipated insufficiency, limited access or possible loss of something experienced as necessary or valuable.
+Conceptual scope: This may concern material resources, time, opportunities, support, affection, attention or other forms of availability. The pattern may persist during actual abundance and may influence decisions without conscious fear.
+Spectrum of expression: Expressions can involve urgency, conservation, accumulation, reluctance to use or share resources, difficulty trusting future availability, discomfort receiving or fear of missing opportunities.
+Illustrative manifestations (non-exhaustive):
+- Physical / bodily: Physical activation when spending, sharing or using something whose future availability feels uncertain.
+- Emotional: fear of running out, unease during abundance because access still feels precarious.
+- Cognitive: expecting availability to disappear, treating opportunities as irreplaceable.
+- Behavioral: stockpiling, conserving, rushing decisions or hesitating to spend when future access feels unreliable, including when present supplies are adequate.
+- Relational: guarding access to attention or support, fearing generosity will not recur.
+- Anticipatory: preparing for shortages despite current availability, anticipating missed opportunities.
+
+29. De-Realization / Threat Intellectualization
+Core definition: This label groups two distinct ways experience may become psychologically distant: altered felt reality of one's surroundings, or movement into conceptual processing that reduces contact with emotionally threatening experience.
+Conceptual scope: Relevant observations can concern changes in how immediate, real or connected the world feels, or the use of explanation, categorization and analysis to manage distress by distancing from felt experience. Either process can be considered independently; analytical ability or curiosity alone does not establish protective intellectualization. Derealization concerns altered felt reality; threat intellectualization concerns protective distance from emotional experience through conceptual processing. Evidence for either is evidence for the corresponding mechanism, not automatically for both.
+Spectrum of expression: Surroundings may feel dreamlike or remote. Separately, an automatic shift into abstract analysis under pressure may create distance from emotional experience.
+Illustrative manifestations (non-exhaustive):
+- Physical / bodily: Surroundings feeling distant or dreamlike, altered sensory immediacy.
+- Emotional: feeling distant from an event’s emotional impact as one shifts into analysis or the surroundings lose their sense of reality.
+- Cognitive: experiencing the world as unreal, shifting into explanation to distance from felt distress.
+- Behavioral: describing painful events analytically or categorizing experience under pressure as contact with the feelings recedes.
+- Relational: discussing relationship conflict abstractly rather than engaging with felt experience.
+- Anticipatory: approaching an anticipated encounter as an abstract problem in a way that creates distance from the feelings it evokes.
+
+
+
+[END OF M1-V11 REFERENCE: 06-definitions-24-29]

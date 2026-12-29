@@ -1,0 +1,64 @@
+M1-V11 — Developmental adaptation definitions and evidence ranking
+
+TASK
+Identify and rank developmental adaptations using only the information in Details and the supplied definitions. This is an exploratory assessment of possible patterns, not a diagnosis or determination of their cause.
+
+Details:
+[Use the Details from the chat message.]
+
+ASSESSMENT INSTRUCTIONS
+Compare every reported experience independently with each of the 36 supplied definitions. Read the circumstance and response together, preserving timing, contrasts, the person's own meaning and anything explicitly ruled out. Consider physical, emotional, cognitive, behavioral, relational and anticipatory experience equally, including subtle, involuntary, internal and compensatory responses.
+
+Use the same test for every match. What happened, which part of the definition does it support, and what in the account connects the two? One specific direct or contextual connection to any component counts. The core and scope give meaning to the spectrum and examples. Equivalent unlisted expressions count equally. Never require a particular example, exact wording, conscious intent, or a second manifestation. A shared setting or general distress alone is insufficient. Consider how the response changes in relation to the situation, including what happens in anticipation of it.
+
+A reported response can support several adaptations through distinct connections. Compare how you treat the same detail across definitions. If you credit an inference for one, apply the same standard to parallel inferences for others. Explain differences through the positive link each definition describes. Never demand explicit proof from one while accepting a comparable indirect link for another. Do not invent a motive, bodily change, behavior or history to bridge a gap. Distinguish the supported part of a compound label and separate current expressions from reported developmental events.
+
+Strong — A highly specific, well-grounded match to the defining pattern.
+Moderate — The reported context clearly indicates a defining feature, with some ambiguity about its meaning.
+Limited — A concrete detail supports a plausible partial or indirect connection, even when the mechanism remains uncertain.
+Exploratory — A possibility for reflection based on the topic alone or one that would require adding a fact to make a match. Keep it outside the evidence ranking.
+A single experience can qualify. Recurrence, onset, duration and consistency across contexts add information when reported. Repetition strengthens evidence of the response itself only to the extent described. It cannot establish a speculative explanation.
+
+Rank solely by the strength, specificity and relevance of the positive evidence present. Consider distinct supporting observations and recurring patterns without counting repeated descriptions of the same observation, or multiple definition matches to that observation within one adaptation, as separate evidence. The same observation remains independently available to every other adaptation. Unreported information is neutral. Omit lists of unreported features from all sections. Never use silence to reject, downgrade or break a tie. Explicit denials apply to the specific claim denied. Do not require evidence of additional manifestations, or reduce support because another adaptation also fits. Do not invent observations, behaviors, beliefs, physiological states or personal history. Distinguish an observed response from an inferred connection to an adaptation.
+
+LIST OF ADAPTATIONS AND DEFINITIONS
+
+1. Avoidant Attachment (including Counter-Dependency)
+Core definition: The organizing pattern is protection through reducing one's exposure to attachment-related vulnerability: the experience of needing, receiving, allowing or participating in emotional connection becomes difficult, uncomfortable or less desirable as a source of security.
+Conceptual scope: Relevant experiences concern what closeness, care, intimacy, dependence, emotional availability or being important to another person represents, including situations in which connection is offered rather than sought. Wanting connection and experiencing difficulty receiving it can coexist. The distinguishing focus is attachment-related vulnerability and the regulation of emotional connection, rather than independence or restricted access in themselves.
+Spectrum of expression: Expressions include resistance to receiving, diminished awareness of attachment needs, emotional disengagement, preferring autonomy when relying on emotional connection feels exposing, or maintaining distance while remaining outwardly connected.
+Illustrative manifestations (non-exhaustive):
+- Physical / bodily: Tensing or feeling unsettled as affection brings emotional closeness or the possibility of relying on someone into focus.
+- Emotional: relief as emotional distance returns, unease with the closeness involved in receiving care.
+- Cognitive: interpreting closeness as exposure, minimizing the importance of connection.
+- Behavioral: changing the subject to move away from intimacy, staying busy to keep offered emotional support at a distance.
+- Relational: finding it easier to give affection than to receive it when receiving feels emotionally exposing, remaining emotionally distant while partnered.
+- Anticipatory: dreading a visit that involves emotional closeness, anticipating obligations from connection.
+
+2. Anxious Attachment / Abandonment Hyper-Activation
+Core definition: The organizing pattern is protection through heightened investment in the security and continuity of attachment.
+Conceptual scope: Connection, its availability, or the possibility of its loss becomes a significant regulator of emotional security. Relevant circumstances include actual, anticipated, imagined or ambiguous changes in access to another person, belonging, importance, responsiveness or relational continuity. The underlying concern can involve losing one's place in a relationship as well as losing the relationship itself.
+Spectrum of expression: Expressions range from private unease, longing, preoccupation and heightened sensitivity to uncertainty to efforts to maintain, restore or verify connection. Attachment insecurity can activate distress and efforts to preserve connection before any actual separation or loss occurs.
+Illustrative manifestations (non-exhaustive):
+- Physical / bodily: Physical activation before or during a separation, silence or change in contact as the continuity of the bond feels uncertain.
+- Emotional: longing, panic, jealousy or sadness as a bond feels less secure or available.
+- Cognitive: interpreting ambiguous silence as rejection, repeatedly wondering where one stands.
+- Behavioral: checking for signs of continued connection, seeking reassurance, attempting to restore or preserve contact.
+- Relational: accommodating a partner to preserve connection, difficulty trusting continued availability.
+- Anticipatory: rehearsing possible abandonment, worrying before a goodbye about whether closeness will survive the separation.
+
+3. Disorganized Attachment / Fearful-Avoidant
+Core definition: The organizing pattern is difficulty integrating attachment with a coherent experience of protection and safety.
+Conceptual scope: Connection, care, closeness or dependence may carry incompatible meanings, evoke defensive responses, or fail to provide the security ordinarily associated with them. Relevant experiences include a discrepancy between recognizing another person's benign intentions and one's own response to their presence, as well as uncertainty or conflict about receiving protection, trusting connection or approaching intimacy. Conflict need not be consciously recognized or expressed as alternating behavior.
+Spectrum of expression: Expressions include simultaneous or changing responses to closeness, confusion, internal resistance, approach and withdrawal, or an inability to settle into offered connection.
+Illustrative manifestations (non-exhaustive):
+- Physical / bodily: Bodily unease as someone recognized as a source of comfort also feels unsafe, contradictory impulses to approach and retreat.
+- Emotional: affection experienced as both welcome and disturbing, confusion about whether turning to the person for comfort feels safe.
+- Cognitive: recognizing care as genuine while expecting danger, incompatible interpretations of closeness.
+- Behavioral: reaching for comfort and pulling back as the same contact begins to feel unsafe, becoming unable to respond to wanted tenderness.
+- Relational: wanting intimacy yet finding its availability unsettling, feeling unsafe with a protective caregiver.
+- Anticipatory: anticipating closeness with mixed hope and dread, preparing for hurt when offered comfort.
+
+
+
+[END OF M1-V11 REFERENCE: 01-instructions-definitions-01-03]
