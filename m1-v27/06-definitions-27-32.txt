@@ -1,0 +1,75 @@
+27. Learned Helplessness
+Core definition: The organizing pattern is a learned expectation that one's efforts, choices or responses will not meaningfully affect unwanted circumstances.
+Conceptual scope: The perceived relationship between action and outcome may remain diminished even when opportunities for influence become available. The pattern can be specific to a situation or domain rather than universal.
+Spectrum of expression: Expressions can involve anticipatory futility, resignation, reduced initiative, difficulty persisting, reluctance to seek help or an internal sense of powerlessness while continuing to act.
+Illustrative manifestations (non-exhaustive):
+- Physical / bodily: Reduced initiation or bodily heaviness when action seems futile.
+- Emotional: resignation, powerlessness, discouragement.
+- Cognitive: expecting efforts to make no difference, believing choices cannot alter outcomes.
+- Behavioral: stopping attempts, not requesting available assistance, acting without expectation of success.
+- Relational: remaining passive in situations where influence seems unavailable, difficulty asserting needs.
+- Anticipatory: expecting future efforts to fail, anticipating that protest will change nothing.
+
+28. Scarcity Conditioning
+Core definition: The organizing pattern is security organized around anticipated insufficiency, limited access or possible loss of something experienced as necessary or valuable.
+Conceptual scope: This may concern material resources, time, opportunities, support, affection, attention or other forms of availability. The pattern may persist during actual abundance and may influence decisions without conscious fear.
+Spectrum of expression: Expressions can involve urgency, conservation, accumulation, reluctance to use or share resources, difficulty trusting future availability, discomfort receiving or fear of missing opportunities.
+Illustrative manifestations (non-exhaustive):
+- Physical / bodily: Tension when using valued resources, urgency around limited access.
+- Emotional: fear of running out, unease during abundance.
+- Cognitive: expecting availability to disappear, treating opportunities as irreplaceable.
+- Behavioral: stockpiling, conserving excessively, rushing decisions, hesitating to spend or use resources.
+- Relational: guarding access to attention or support, fearing generosity will not recur.
+- Anticipatory: preparing for shortages despite current availability, anticipating missed opportunities.
+
+29. De-Realization / Threat Intellectualization
+Core definition: This label groups two distinct ways experience may become psychologically distant: altered felt reality of one's surroundings, or movement into conceptual processing that reduces contact with emotionally threatening experience.
+Conceptual scope: Relevant observations can concern changes in how immediate, real or connected the world feels, or the use of explanation, categorization and analysis to manage distress by distancing from felt experience. Either process can be considered independently; analytical ability or curiosity alone does not establish protective intellectualization. Derealization concerns altered felt reality; threat intellectualization concerns protective distance from emotional experience through conceptual processing. Evidence for either is evidence for the corresponding mechanism, not automatically for both.
+Spectrum of expression: Expressions may include dreamlike or remote surroundings, observing events at a remove, focusing on abstract meaning instead of emotional engagement, or an automatic shift into analysis under pressure.
+Illustrative manifestations (non-exhaustive):
+- Physical / bodily: Surroundings feeling distant or dreamlike, altered sensory immediacy.
+- Emotional: feeling detached from the emotional significance of events.
+- Cognitive: experiencing the world as unreal, shifting into explanation to distance from felt distress.
+- Behavioral: describing painful events analytically while disengaging from their emotional impact, categorizing experience under pressure.
+- Relational: discussing relationship conflict abstractly rather than engaging with felt experience.
+- Anticipatory: anticipating a difficult encounter as an abstract problem, preparing analysis to manage emotional exposure.
+
+30. Splitting / Black-and-White Thinking
+Core definition: The organizing pattern is protection or simplification through separating complex, mixed or ambiguous experiences into sharply opposed categories.
+Conceptual scope: Nuance, uncertainty or simultaneous conflicting qualities may become difficult to integrate. Relevant circumstances include evaluations of oneself, others, relationships, outcomes, morality or expectations.
+Spectrum of expression: Expressions can involve absolute conclusions, all-or-nothing standards, abrupt shifts in evaluation, treating one adverse feature as defining the whole, or internal pressure to resolve ambiguity into a single position.
+Illustrative manifestations (non-exhaustive):
+- Physical / bodily: Distress linked to being unable to resolve an evaluation into mutually exclusive categories; bodily activation is relevant only through that connection.
+- Emotional: rapid shifts between admiration and contempt, distress at mixed feelings.
+- Cognitive: interpreting one mistake as total failure, categorizing people as wholly good or bad.
+- Behavioral: abandoning an effort after an imperfect result, abruptly reversing evaluations.
+- Relational: idealizing or devaluing someone, difficulty holding positive and negative qualities together.
+- Anticipatory: anticipating only total success or disaster, rehearsing mutually exclusive outcomes.
+
+31. Hyper-Rebellion / Oppositional Adaptation
+Core definition: The organizing pattern is protection of agency through resistance to circumstances experienced as imposed, coercive, intrusive or limiting.
+Conceptual scope: Requests, expectations, assistance, authority or obligations may acquire a meaning of threatened freedom even when the external demand is ordinary or benign.
+Spectrum of expression: Expressions can involve automatic internal resistance, anger, discomfort, refusal, doing the opposite, withdrawing cooperation or a heightened need to retain choice. A person may comply outwardly while experiencing substantial opposition internally.
+Illustrative manifestations (non-exhaustive):
+- Physical / bodily: Bodily resistance when directed, tension at imposed expectations.
+- Emotional: anger or unease when choice feels threatened, relief when autonomy returns.
+- Cognitive: interpreting requests as coercion, feeling compelled to reclaim agency.
+- Behavioral: refusing, delaying, doing the opposite, complying while internally resisting.
+- Relational: resisting help experienced as controlling, reacting strongly to authority.
+- Anticipatory: anticipating restriction before a request, preparing to defend one's freedom.
+
+32. Identification with the Aggressor / Bully Adaptation
+Core definition: The organizing pattern is internalizing or adopting aspects of a threatening or dominating position as a possible means of protection from vulnerability, helplessness or subordination.
+Conceptual scope: Relevant experiences may involve taking on a threatening model's attitudes, methods, standards or relational stance, whether directed toward oneself or others. The pattern can operate through internal attitudes without overt aggression. Current expressions may suggest this pathway, but a particular aggressor or developmental history cannot be established without reported information. Present-day adoption of a dominating or threatening stance may support exploration of this mechanism when the reported context connects it to protection from vulnerability or subordination; identification with a particular model is a separate historical inference.
+Spectrum of expression: Expressions can include punitive self-treatment, preemptive intimidation, identification with power, coercive control, contempt for vulnerability or reproducing learned threatening dynamics.
+Illustrative manifestations (non-exhaustive):
+- Physical / bodily: Bodily adoption of a threatening stance in response to vulnerability.
+- Emotional: contempt for weakness, relief through feeling powerful.
+- Cognitive: adopting a threatening model's punitive standards, equating dominance with protection.
+- Behavioral: preemptive intimidation, reproducing coercive methods, treating oneself harshly.
+- Relational: taking the controlling position in a familiar threatening dynamic, directing learned hostility toward others or oneself.
+- Anticipatory: anticipating vulnerability and preparing to occupy the powerful position.
+
+
+
+[END OF M1-V11 REFERENCE: 06-definitions-27-32]

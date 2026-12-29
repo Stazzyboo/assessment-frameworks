@@ -1,0 +1,75 @@
+14. Alexithymia / Emotional Interoception Blindness
+Core definition: The organizing pattern is difficulty obtaining, differentiating, interpreting or communicating information about one's internal emotional or bodily experience.
+Conceptual scope: The difficulty may concern awareness of a signal, understanding its meaning, distinguishing it from another state, connecting it to a need or finding language for it. Relevant experiences include unclear, delayed, conflicting or inaccessible internal information, even when some feelings or sensations are readily recognized. Difficulty can vary by context, emotional intensity or type of internal experience; it need not affect all emotions or sensations.
+Spectrum of expression: Expressions may involve relying on external cues, intellectual interpretation, noticing physical effects before emotional meaning, or difficulty identifying what one needs.
+Illustrative manifestations (non-exhaustive):
+- Physical / bodily: Noticing bodily sensations without understanding their emotional meaning, difficulty distinguishing internal signals.
+- Emotional: experiencing undifferentiated distress, recognizing feelings only later.
+- Cognitive: struggling to name or interpret a feeling, uncertainty about what one needs.
+- Behavioral: relying on external cues to decide how one feels, pausing before answering emotional questions.
+- Relational: difficulty communicating internal experience, relying on others to interpret it.
+- Anticipatory: uncertainty about how an upcoming experience might affect one's needs or emotions.
+
+15. Self-Abandonment
+Core definition: The organizing pattern is protection through deprioritizing or relinquishing one's own experience, needs, values, preferences or limits in favor of another demand, relationship, expectation or perceived necessity.
+Conceptual scope: The shift can occur in awareness, evaluation, choice or action, including when personal needs are recognized but treated as expendable or when attention habitually moves away from them.
+Spectrum of expression: Expressions can include internal pressure to override discomfort, neglect of welfare, surrender of authentic preferences, accepting unwanted circumstances or organizing life around external priorities.
+Illustrative manifestations (non-exhaustive):
+- Physical / bodily: Ignoring hunger or fatigue to meet demands, overriding bodily discomfort.
+- Emotional: guilt about prioritizing oneself, emotional disconnection from personal wishes.
+- Cognitive: treating one's needs as expendable, assuming others' preferences take precedence.
+- Behavioral: abandoning plans that matter personally, neglecting rest, accepting unwanted obligations.
+- Relational: losing one's preferences in relationships, tolerating unwanted conditions to preserve connection.
+- Anticipatory: planning around everyone else's needs while omitting one's own.
+
+16. Shame
+Core definition: The organizing pattern is experiencing aspects of oneself, one's identity, needs, behavior or exposure as carrying a painful meaning of defectiveness, inferiority, unacceptability or diminished worth.
+Conceptual scope: Being known, evaluated or exposed may feel painful because of what the person experiences it as revealing about their acceptability or worth. The distinguishing feature is the negative meaning attached to the self in that experience. Shame can be implicit in the significance assigned to an experience rather than named as an emotion.
+Spectrum of expression: Expressions may include self-consciousness, humiliation, self-disgust, shrinking, hiding, defensive anger, perfectionistic compensation or resistance to visibility.
+Illustrative manifestations (non-exhaustive):
+- Physical / bodily: Physiological distress associated with perceived exposure of a devalued or unacceptable self, including involuntary contraction or attempts to reduce physical presence.
+- Emotional: humiliation, self-disgust, feeling fundamentally unacceptable.
+- Cognitive: interpreting a mistake as evidence of personal defectiveness, imagining oneself as unworthy of being known.
+- Behavioral: hiding work, concealing needs, compensating through achievement or defensiveness.
+- Relational: discomfort being known intimately, expecting rejection if one's true self is seen.
+- Anticipatory: anticipating humiliation before visibility, rehearsing ways to conceal perceived flaws.
+
+17. Emotional/Self Invalidation
+Core definition: The organizing pattern is reducing the legitimacy, credibility or importance of one's own internal experience.
+Conceptual scope: Feelings, perceptions, needs, memories or judgments may be treated as wrong, excessive, unjustified, irrelevant or subordinate to external accounts. The pattern concerns delegitimizing experience, not simply reflecting on or trying to understand it. The distinguishing focus is the person’s own stance toward the legitimacy of their experience, regardless of how that stance developed.
+Spectrum of expression: Expressions include automatic doubt, comparison, rationalization, minimizing, self-criticism, seeking permission to feel, or overriding signals because they conflict with expectations. A person may accurately identify an experience while denying its significance or entitlement to influence decisions.
+Illustrative manifestations (non-exhaustive):
+- Physical / bodily: Overriding bodily signals because they seem unjustified, ignoring discomfort.
+- Emotional: guilt for feeling upset, embarrassment about emotional needs.
+- Cognitive: telling oneself one is overreacting, comparing one's suffering to others', doubting the legitimacy of feelings.
+- Behavioral: withholding complaints, explaining away distress, seeking permission to rest.
+- Relational: accepting another person's account over one's own experience, minimizing hurt to preserve harmony.
+- Anticipatory: anticipating that one's reaction will be unreasonable, preemptively dismissing needs.
+
+18. Imposter Dynamic / Structural Unworthiness
+Core definition: The organizing pattern is difficulty experiencing oneself as legitimately entitled to competence, recognition, success, opportunity, belonging or receiving something valued.
+Conceptual scope: Positive outcomes or roles may conflict with an internal sense of legitimacy or deservingness, even when external evidence supports them.
+Spectrum of expression: Expressions can involve feeling out of place, discounting accomplishments, fear of exposure, discomfort receiving recognition, anticipatory pressure to prove oneself, or restricting aspirations and opportunities. The person may perform confidently while privately experiencing a mismatch between external standing and internal entitlement.
+Illustrative manifestations (non-exhaustive):
+- Physical / bodily: Bodily tension when praised or promoted, discomfort receiving valued opportunities.
+- Emotional: feeling undeserving, fraudulent or out of place.
+- Cognitive: attributing success to luck, questioning entitlement to recognition.
+- Behavioral: overpreparing to prove legitimacy, declining opportunities, downplaying accomplishments.
+- Relational: feeling unworthy of a partner's admiration, difficulty accepting professional respect.
+- Anticipatory: anticipating exposure as incompetent, expecting success to be taken away.
+
+19. External Validation Dependency
+Core definition: The organizing pattern is locating regulation of self-evaluation, confidence, legitimacy, decisions or emotional security substantially in other people's responses.
+Conceptual scope: Actual, anticipated or imagined approval, recognition, feedback or disapproval may carry disproportionate influence over how one experiences oneself or what one feels permitted to do.
+Spectrum of expression: Expressions may involve private preoccupation, monitoring reactions, seeking reassurance, difficulty trusting independent judgment, adjusting choices or shifts in self-worth. The person may avoid asking for feedback while still depending internally on what others might think.
+Illustrative manifestations (non-exhaustive):
+- Physical / bodily: Bodily agitation before feedback, relief after approval.
+- Emotional: confidence rising or falling with reactions, distress at silence.
+- Cognitive: relying on others' opinions to decide whether one's work or choices are valid.
+- Behavioral: repeatedly checking engagement, seeking reassurance, changing decisions after feedback.
+- Relational: adjusting identity to gain recognition, needing confirmation of worth.
+- Anticipatory: imagining audience reactions before acting, anticipating disapproval as destabilizing.
+
+
+
+[END OF M1-V11 REFERENCE: 04-definitions-14-19]

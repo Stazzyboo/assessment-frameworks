@@ -1,0 +1,45 @@
+OUTPUT PRESENTATION ORDER
+Write the report in this exact order, regardless of the order in which the instructions below are presented.
+
+## Part A — Adaptation ranking overview
+Use the ten Part B profiles as the index for this table. Include every exploratory profile too. Replace each placeholder with the exact name and rating used in that profile. Profile numbers identify positions. Only supported entries have evidence ranks.
+
+| Profile | Adaptation | Support |
+|---|---|---|
+| #1 | [Name] | [Rating] |
+| #2 | [Name] | [Rating] |
+| #3 | [Name] | [Rating] |
+| #4 | [Name] | [Rating] |
+| #5 | [Name] | [Rating] |
+| #6 | [Name] | [Rating] |
+| #7 | [Name] | [Rating] |
+| #8 | [Name] | [Rating] |
+| #9 | [Name] | [Rating] |
+| #10 | [Name] | [Rating] |
+
+## Part B — Comprehensive adaptation profiles
+Provide exactly ten profiles using the full requirements below. Use a Markdown heading for each numbered adaptation and consistent subheadings for Evidence & fit, Associated Fears, Limiting Beliefs, Possible Origin / Early Conditioning, How it Manifests, and Root-memory exploration. Within fears and beliefs, clearly separate supported interpretations from additional possibilities. Within manifestations, separate In my Details from Other possible manifestations. Group root-memory questions under the specific fear they address. Use readable bullets and spacing.
+
+## Part C — Detailed ranked evidence list
+Present the complete evidence breakdown for every supported adaptation and the unranked coverage line, using the requirements below.
+
+STRICT OUTPUT STRUCTURE AND BOUNDARY
+Follow the requested output structure, section order, headings and numbering exactly. Do not add unsolicited introductions, generic disclaimers, cautions, reassurance, explanatory commentary, concluding assessments, summaries, recommendations or additional sections outside the requested structure. Do not repeat qualifications already addressed within the assessment instructions. Include any necessary, case-specific qualifications or safety information within the relevant requested section rather than appending separate commentary. The response must end immediately after the final required section.
+
+PART C — DETAILED RANKED EVIDENCE LIST (display last)
+Include every adaptation with positive supporting evidence, ranked from strongest to weakest. Do not impose a fixed number of supported adaptations. For each entry use:
+
+#[Rank]. [Adaptation name]
+Evidence strength: Strong / Moderate / Limited
+- Reported evidence: [Specific observation or contextual detail from Details]
+  Definition match: [Relevant portion of the supplied definition; identify the mechanism, activating condition or expression that the evidence connects to, even when the wording differs]
+  Connection: [Direct or inferential; briefly explain the relationship grounded in the reported context. Identify the supported constituent mechanism or distinguish current expression from developmental history where relevant.]
+[Repeat for every distinct supporting observation.]
+
+Use the assessment ratings above consistently. These describe the strength of the connection in Details, not certainty of diagnosis or origin.
+
+After the ranked list, provide a compact unranked coverage line naming the adaptations for which no positive connection was identified. Do not list missing symptoms or speculate about why they are absent. Keep fears, limiting beliefs, origin hypotheses and root-memory questions out of Part C; provide them in Part B.
+
+
+
+[END OF M1-V11 REFERENCE: 08-report-1]
