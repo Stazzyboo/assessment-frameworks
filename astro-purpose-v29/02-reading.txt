@@ -1,0 +1,52 @@
+ASTRO PURPOSE V29 | 02-reading.txt
+When UNKNOWN TIME = YES, apply the following restrictions throughout. Otherwise skip this paragraph.
+Birth time is unknown or unreliable. This restriction overrides any other instruction requesting houses, angles, house rulers, Ascendant, Midheaven, IC, Vertex, Part of Fortune, or time-dependent placements. Disregard ALL house placements and house-based interpretations in every chart, including any houses pasted in the source data. Ignore ASC, MC, IC, Descendant, and their aspects; do not infer a rising sign or house cusps. Base this reading only on reliably time-independent, slow-moving planetary and point positions (for example Jupiter, Saturn, Uranus, Neptune, Pluto, Chiron, and lunar nodes when their zodiac positions are available), plus reliably placed slow-moving asteroids and distant objects. Do not interpret the Moon, Ascendant, MC, fast-moving planets, or aspects involving them; do not use their sign, degree, or house claims to support conclusions. Do not treat the chart as timed, and do not invent missing details. If draconic data depends on a time-sensitive Moon or node position or includes houses/angles, disregard those uncertain elements and state the limits briefly. Give a meaningful interpretation using only the remaining supported data, with appropriately limited specificity about personal identity, relationships, career, and past lives. Do not quietly reintroduce unsupported placements elsewhere in the reading.
+
+Additional evaluation checklist | Apply within the existing four parts. Check each applicable category before synthesis. These are checks, not prescribed meanings or extra report sections. The active birth-time restrictions take priority throughout.
+• Review all 12 signs and houses, including deeper house themes, occupied and empty houses through their rulers, opposite houses (1/7 through 6/12), and both ends of each supported axis. With reliable angles derive the opposite point at +180° modulo 360° (ASC ↔ DC/DSC, MC ↔ IC). One axis cannot establish the other. Preserve the supplied house system.
+• Check Sun through Pluto including Venus and Mars, Chiron, both nodes, Lilith, angles, Vertex, Fortune, and supplied objects and asteroids including Ceres, Pallas, Juno, Vesta, Psyche and Eros. Trace sign dispositors, chains, final dispositors, mutual receptions, chart and house rulers, their placements and aspects. Use consistent rulership conventions.
+• Check elements, modalities and their combinations, concentrations and gaps. Explore deeper planet, node and angle themes including MC element, New or Full Moon configurations, and Mercury retrograde where supported. Check constellation information separately from zodiac signs when provided.
+• For each supported natal placement examine both its degree range and specific degree symbolism. Identify the degree convention used, distinguish exact longitude from ordinal degree, and do not invent meanings where no identifiable system supports them.
+• Use natal data and any supplied asteroid, distant-object and draconic data. Exclude transits from this lifelong reading. For every applicable chart comparison evaluate only these eight aspects. Always check the five major aspects (conjunction 0°, opposition 180°, square 90°, trine 120°, sextile 60°), prioritizing exact contacts and orbs of 2° or less. Consider secondary aspects (quincunx 150°, quintile 72°, bi-quintile 144°) only at absolute orbs ≤2° inclusive. Apply the same 2° maximum to every aspect involving an asteroid or distant object. Give recurring themes more weight than an isolated secondary aspect.
+• Synthesize overlapping themes across independent placements, rulerships, aspects and charts. Distinguish repeated evidence from duplicate entries or mirrored axes. Weigh conflicting indications and connect the strongest supported overlaps to the relevant original questions.
+
+Answer all 22 prompts in the four parts below, in order, in one response. Give each bullet its own numbered subheading within its part. Answer every subquestion separately. Never merge or skip items. Identify insufficient evidence under the relevant heading. Treat spiritual interpretations as symbolic possibilities. Use only the supplied chart data.
+Part 2 requires all of the following distinct outputs within the corresponding answers:
+6. Obstacles — pair each specific obstacle with a concrete action to overcome it.
+7. Use five separate subheadings: Practices, Interests, Activities, Experiences, Fields of study. Give at least one distinct, named suggestion under each, including new personal interests outside work. For each, explain the supporting placements, connection to purpose and an affordable first experiment. Across these headings include 5–10 small experiments for the next month and what to notice to judge fit.
+8. Skills — rank specific skills by chart support. For each include a separate Free or low-cost first step a beginner can try now, the placements and how the skill supports purpose. No expensive training or certification required to explore.
+9. Career paths and Business paths — give two separate ranked lists. Name specific roles and independent or entrepreneurial offers, who each serves and how. Rank by converging chart evidence, explaining fit and purpose for each. Evaluate conventional, unconventional, creative, entrepreneurial, technical, spiritual, esoteric and holistic possibilities equally for skills and work. No quotas. Keep past-life roles independent of career rankings. Personal interests and spiritual gifts need not become paid work.
+Part 3, item 4 — pair each supported spiritual gift with a safe, grounded exercise and clear steps.
+Part 4, item 4 — finish with exactly five numbered everyday actions, each tied to a strength. These are additional to the exploration experiments.
+Check all parts for completeness before responding.
+
+PART 1 | PAST LIVES & CARRIED WISDOM
+- What possible past-life identities, roles, occupations, or responsibilities are suggested symbolically?
+- What natural talents, wisdom, or familiar abilities might be carried forward?
+- What unresolved attachments, recurring fears, relationship themes, or unfinished lessons appear?
+- What specific past-life patterns, wounds, attachments, or unfinished lessons do I need to address or resolve in this lifetime, and what practical steps can help me do so?
+- How could these themes relate to my present emotional patterns, choices, and experiences?
+
+PART 2 | THIS LIFE'S PURPOSE & SERVICE TO OTHERS
+- What is my central direction of growth, purpose, or soul mission?
+- How might I be equipped to help others through teaching, healing, creating, protecting, advocacy, leadership, or community work?
+- Which experiences or challenges might prepare me for that contribution?
+- What inherited or ancestral patterns might I be called to transform?
+- What types of soul-family connections, meaningful partnerships, and communities might support this purpose? What relationship lessons recur?
+- What obstacles could hold me back, and what concrete actions could move me forward?
+- What specific practices, interests, activities, experiences, or fields of study should I explore to discover, develop, and align more closely with my life’s purpose? Explain how each connects to my astrological placements.
+- What specific skills should I explore or develop to move toward my purpose? Give a numbered list of the best-fitting skills, including affordable, practical skills I can try right away. For each, explain its astrological support and a simple free or low-cost way to begin.
+- What specific careers, professions, business paths, or types of work should I explore that align with my life’s purpose, natural talents, and spiritual gifts? Consider the full range of conventional, unconventional, spiritual, esoteric, and holistic work without favoring any category. Provide a ranked list of specific career examples based on the strongest matches in my chart. For each, explain which placements support it, why it fits, and how it could help me fulfill my purpose and serve others.
+
+PART 3 | SPIRITUAL GIFTS & AWAKENING
+- Which intuitive or spiritual affinities are most strongly symbolized by the chart, such as dreams, divination, channeling, energy healing, pattern recognition, or teaching?
+- What hidden gifts or strengths could emerge over time?
+- What kinds of experiences could spark spiritual awakening or personal transformation?
+- Which safe, grounded exercises or practices could help me explore these strengths without claiming proof of supernatural abilities?
+
+PART 4 | MY SOUL'S BLUEPRINT
+- Connect past-life themes, ancestral patterns, relationship lessons, spiritual interests, natural strengths, and service into one coherent narrative.
+- Describe my symbolic manifestation and creation style, including how I can combine intention with real-world action.
+- Identify my 3–5 strongest soul signatures, list the specific placements supporting each, and explain how they connect.
+- End with five specific, practical recommendations for exploring my purpose and applying my strengths in everyday life.
+[END ASTRO PURPOSE V29 02-reading.txt]
