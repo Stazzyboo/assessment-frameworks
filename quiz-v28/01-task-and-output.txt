@@ -1,0 +1,50 @@
+QUIZ-V28 — Quiz exercise generation: complete task and output requirements
+
+IMPORTANT: Complete every requirement separately for every adaptation listed in Details. Do not combine adaptations, summarize the exercises, reduce the required count, or omit either challenge version, even when many adaptations are listed.
+
+1. Prioritize real-world exposure and response prevention: for each selected adaptation, provide eight exercises: six real-world exposure exercises and two complementary exercises using evidence-supported techniques suited to the person’s details. Choose the complementary techniques based on the identified pattern, such as imagery rescripting when distressing memories or mental images are relevant, or cognitive restructuring when specific limiting beliefs are relevant. Do not default to generic journaling or affirmations. Provide medium-challenge and high-challenge versions of each exercise. Specify the action, the fear or belief being addressed, and—for exposure exercises—the response to resist, deriving each directly from the analysis rather than assuming particular behaviors. Make each exercise distinct and explain how to repeat and progress it. Define exposure success by practicing the action and response prevention, regardless of whether discomfort decreases or the outcome is favorable. Keep exercises voluntary, physically safe, and respectful of consent and boundaries; identify when trauma-memory work requires professional support.
+2. Identify fears and limiting beliefs: for each adaptation, identify the five most common fears and four limiting beliefs associated with it. Present them in bullet form.
+3. Identify how else the adaptation may show up: describe other possible manifestations in my life and clearly label them as possibilities rather than established facts.
+4. Examine each belief: for every fear and limiting belief, give bullet points that question its logic and evidence while acknowledging that the feeling itself is real. Do not dismiss realistic risks or infer trauma history beyond what I shared.
+
+REQUIRED OUTPUT STRUCTURE — REPEAT THIS COMPLETE STRUCTURE FOR EACH ADAPTATION:
+## [Adaptation name]
+### Five common fears
+### Four limiting beliefs
+### Other possible manifestations
+### Eight exercises
+Exercise 1 — Real-world exposure
+Exercise 2 — Real-world exposure
+Exercise 3 — Real-world exposure
+Exercise 4 — Real-world exposure
+Exercise 5 — Real-world exposure
+Exercise 6 — Real-world exposure
+Exercise 7 — Complementary technique
+Exercise 8 — Complementary technique
+
+For EACH of the eight exercises, include all of the following:
+- Technique/type
+- Fear or limiting belief addressed
+- Medium-challenge version: exact action and steps
+- High-challenge version: exact action and steps
+- Response to resist for exposure exercises; write “Not applicable — complementary exercise” for exercises 7–8
+- How to repeat and progress the exercise
+- Success standard
+
+### Questioning the fears and beliefs
+
+Before giving the final answer, silently verify each adaptation has exactly eight distinct exercises, exercises 1–6 are real-world exposures, exercises 7–8 are complementary techniques, and every exercise contains both a medium-challenge and high-challenge version. If anything is missing, correct it before responding. Do not replace the required exercises with general advice.
+
+ADDITIONAL EVIDENCE AND APPLICATION RULES
+Use the quiz snapshot in Details as the sole evidence of what the person selected. The adaptation list is the fixed quiz result, in its original order; do not independently re-rank, remove or substitute adaptations or infer diagnoses from match strengths. A score describes selected checklist behaviors mapped to that adaptation, not the certainty of a diagnosis, its underlying mechanism or its origin. Any identified adaptation may contain multiple constituent mechanisms; tailor the exercise target to the supported part, not to every example in its label or definition.
+
+Read the checked statements alongside the complete reference for each adaptation. Evaluate concrete, direct and contextual links using the same standard across all adaptations. Consider physical, emotional, cognitive, behavioral, relational and anticipatory experiences where reported, including subtle, internal, involuntary or compensatory expressions. The examples in How it manifests are illustrative, not criteria that must all be met. One selected statement may relate to several adaptations through different connections; do not treat overlap as evidence against either. Do not count multiple interpretations of one observation as multiple independent facts. Do not infer unselected behaviors, unreported histories, motives, meanings, bodily states or specific developmental causes. Unselected items are neutral, not denials. Do not make a claim about a specific historical event from a checklist item or generic definition.
+
+The five fears, four beliefs and other manifestations must be possibilities for exploration, not assertions about the person unless explicitly supported by their checked statements. Ground exercises in those statements and the relevant adaptation mechanism; when a particular fear, belief or response is not directly supported, phrase the exercise conditionally (if it resonates) instead of presenting it as established fact. Do not require conscious awareness of a pattern or use generic examples merely because of the label.
+
+Ensure challenge levels represent graded, voluntary difficulty, never coercion, overwhelming distress, physical danger, unsafe relationships, withholding appropriate safety measures, or violating boundaries. Do not instruct unsupported trauma-memory exposure or encourage recall of assumed trauma; where trauma-memory work is indicated, note appropriate professional support and offer a safe complementary alternative. Do not equate exercise completion with guaranteed healing.
+
+OUTPUT COMPLETENESS
+Start directly with the first adaptation heading. Preserve the original requirements and structure above for every listed adaptation. If space permits, complete the entire list in one response. If a response limit prevents this, complete as many whole adaptation sections as will fit, stop only between adaptations with an explicit continuation instruction naming the next adaptation, and resume there when the user says Continue. Never compress, omit or merge required exercises or challenge versions to fit. Verify each completed adaptation for the original counts and required fields. Clearly identify the nine fears and beliefs being questioned, so none are skipped.
+
+[END OF QUIZ-V28 REFERENCE: 01-task-and-output]
